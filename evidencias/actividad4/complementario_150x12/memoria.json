@@ -1,0 +1,44 @@
+[
+  {
+    "version": 1,
+    "perfil": [
+      98,
+      10,
+      0.5601092896174863,
+      0.8071428571428572
+    ],
+    "presupuesto": 4850,
+    "p_mutacion": 0.01,
+    "estado": "factible",
+    "J": 0.366535,
+    "evaluaciones": 4850
+  },
+  {
+    "version": 1,
+    "perfil": [
+      148,
+      10,
+      0.765625,
+      0.8135135135135135
+    ],
+    "presupuesto": 4850,
+    "p_mutacion": 0.01,
+    "estado": "factible",
+    "J": 0.47746,
+    "evaluaciones": 4850
+  },
+  {
+    "version": 1,
+    "perfil": [
+      102,
+      8,
+      0.6588628762541806,
+      0.7683823529411765
+    ],
+    "presupuesto": 4850,
+    "p_mutacion": 0.01,
+    "estado": "factible",
+    "J": 0.417437,
+    "evaluaciones": 4850
+  }
+]
