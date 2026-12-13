@@ -1,0 +1,30 @@
+{
+  "base": "1844c74fbee115d2be66663c45cf143fab6dba9b",
+  "fecha": "2026-12-12T21:09:15.766112-05:00",
+  "comparaciones": [
+    {
+      "archivo": "resultados_por_semilla.csv",
+      "filas_original": 912,
+      "filas_copia": 912,
+      "campo_excluido": "tiempo_ms",
+      "diferencias": []
+    },
+    {
+      "archivo": "resumen.csv",
+      "filas_original": 42,
+      "filas_copia": 42,
+      "campo_excluido": "tiempo_ms_mediana",
+      "diferencias": []
+    }
+  ],
+  "metadatos_coinciden": {
+    "semillas": true,
+    "n_semillas": true,
+    "parametros_ag": true,
+    "pesos_J": true,
+    "presupuesto_local": true,
+    "huella_codigo_core": true,
+    "huella_escenarios": true
+  },
+  "alcance": "CSV sin tiempos y metadatos deterministas. No se exige identidad gráfica ni del entorno."
+}

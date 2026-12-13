@@ -1,0 +1,18 @@
+Copia temporal del SHA 1844c74fbee115d2be66663c45cf143fab6dba9b · python -X utf8 -m pytest -q
+...........................................                              [100%]
+43 passed in 7.87s
+Copia temporal del SHA 1844c74fbee115d2be66663c45cf143fab6dba9b · python -X utf8 experiments/run_experiments.py --semillas 30
+  listo: base_6x3 (5.8 s acumulados)
+  listo: carga_moderada_20x5 (13.6 s acumulados)
+  listo: heterogeneidad_30x6 (23.5 s acumulados)
+  listo: escala_150x12 (67.5 s acumulados)
+  listo: cambio_entorno_antes (75.4 s acumulados)
+  listo: cambio_entorno_despues (83.8 s acumulados)
+  listo: sobrecarga_previa (90.9 s acumulados)
+  listo: saturacion (90.9 s acumulados)
+  listo: sin_competente (90.9 s acumulados)
+  listo: empaquetado_dificil (97.2 s acumulados)
+Evidencias escritas en C:\Users\Usuario\AppData\Local\Temp\bioasigna_1844c74_0gdymrr5\evidencias
+resultados_por_semilla.csv 912 912 diferencias 0
+resumen.csv 42 42 diferencias 0
+Metadatos {'semillas': True, 'n_semillas': True, 'parametros_ag': True, 'pesos_J': True, 'presupuesto_local': True, 'huella_codigo_core': True, 'huella_escenarios': True}
