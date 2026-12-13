@@ -41,7 +41,12 @@ def observar(inst, anterior):
         elif inst.r[j] == 0:
             regla("Capacidad", fid + " sin saldo", "Impedir esfuerzo adicional")
     temas = {s["tematica"]: len(d) for s, d in zip(inst.solicitudes, inst.dominio)}
-    regla("Competencias", "Activos por tema · " + str(temas), "Restringir candidatos por solicitud")
+    cobertura = " · ".join(
+        f"{tema} ({n} {'persona activa' if n == 1 else 'personas activas'})"
+        for tema, n in sorted(temas.items())
+    )
+    regla("Competencias", cobertura or "Sin temas solicitados",
+          "Considerar solo responsables con la competencia requerida")
     razones = diagnosticar_infactibilidad(inst)
     if razones:
         regla("Restricción dura", razones[0], "Detener sin buscar")

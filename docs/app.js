@@ -3,7 +3,7 @@
 
 const PYODIDE_VERSION = 'v0.26.4';
 const CDN = 'https://cdn.jsdelivr.net/pyodide/' + PYODIDE_VERSION + '/full/';
-const ASSET_V = '4.0.0';
+const ASSET_V = '4.0.1';
 const CLAVE = 'bioasigna.memoria.v1';
 const PARAMS_BASE = { semilla: 42, poblacion: 50, generaciones: 100, p_cruce: 0.8,
   p_mutacion: 0.05, torneo: 3, elitismo: 2 };
@@ -292,7 +292,7 @@ function tabla(el, cabeceras, filas, numericas) {
 function renderDatos() {
   const inst = estado.actual;
   tabla($('tablaFuncionarios'), ['ID', 'Competencias', 'Capacidad (h)', 'Pendiente (h)', 'Residual (h)'],
-    inst.funcionarios.map(f => ({ celdas: [esc(f.id), esc(f.competencias.join(', ')), fmt(f.capacidad, 1),
+    inst.funcionarios.map(f => ({ celdas: [esc(f.id), esc(f.competencias.join(', ') || 'Sin competencias'), fmt(f.capacidad, 1),
       fmt(f.pendiente, 1), fmt(Math.max(0, f.capacidad - f.pendiente), 1)] })), [2, 3, 4]);
   tabla($('tablaSolicitudes'), ['ID', 'Temática', 'Esfuerzo (h)', 'Prioridad'],
     inst.solicitudes.map(s => ({ celdas: [esc(s.id), esc(s.tematica), fmt(s.esfuerzo, 1), esc(s.prioridad || 'Media')] })), [2]);

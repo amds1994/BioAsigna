@@ -81,6 +81,9 @@ async function probar(browser) {
   await elegir('modo','cognitivo');
   const cognitivo = await ejecutar();
   await comparar(cognitivo);
+  const competencias = await page.locator('#traza tr').filter({hasText:'Competencias'}).locator('td').nth(1).innerText();
+  assert.equal(competencias, 'T1 (2 personas activas) · T2 (3 personas activas) · T3 (2 personas activas) · T4 (2 personas activas) · T5 (3 personas activas)');
+  console.log('Competencias visibles', competencias);
   await capturar('05_cognitivo','resultados','Cognitivo con historial vacío');
   assert.equal(cognitivo.ag.intentos.length, 2);
   await capturar('06_metacognicion','seguimiento','Ajuste real y resultado de los dos intentos');
