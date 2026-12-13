@@ -30,7 +30,10 @@ def analizar(ruta):
         filas = list(csv.DictReader(f))
     n = meta["semillas"]
     casos = sorted({f["escenario"] for f in filas})
-    assert len(casos) == 9 and len(filas) == (8*n+1)*len(MODOS)
+    if meta.get("complementario"):
+        assert casos == ["escala_150x12"] and n == 30 and len(filas) == n * len(MODOS)
+    else:
+        assert len(casos) == 9 and len(filas) == (8*n+1)*len(MODOS)
     grupos = {(c, m): {int(f["semilla"]): f for f in filas if f["escenario"] == c and f["modo"] == m}
               for c in casos for m in MODOS}
     resumen, pares = [], []
@@ -87,7 +90,34 @@ def analizar(ruta):
         print("|"+"|".join(campos)+"|", "|"+ "---|"*len(campos), sep="\n", file=f)
         for r in resumen:
             print("|"+"|".join("—" if r[k] is None else r[k] if isinstance(r[k], str) else f"{r[k]:.6g}" for k in campos)+"|", file=f)
-    graficar(out, casos, grupos, resumen, n)
+    if meta.get("complementario"):
+        graficar_escala(out, casos[0], grupos)
+    else:
+        graficar(out, casos, grupos, resumen, n)
+
+
+def graficar_escala(out, caso, grupos):
+    fig, ax = plt.subplots(figsize=(11, 5.6))
+    etiquetas = []
+    for i, modo in enumerate(MODOS):
+        js = valores(grupos[caso, modo].values(), "J")
+        etiquetas.append(f"{NOMBRES[i]}  ({len(js)}/30)")
+        if js:
+            cajas = ax.boxplot(js, vert=False, positions=[i], patch_artist=True, widths=.5,
+                               medianprops={"linewidth": 2, "color": "#132e46"})
+            cajas["boxes"][0].set_facecolor(COLORES[i])
+            cajas["boxes"][0].set_alpha(.6)
+    ax.set_yticks(range(len(MODOS)), etiquetas)
+    ax.invert_yaxis()
+    ax.grid(axis="x", alpha=.2)
+    ax.set_xlabel("Costo J en asignaciones factibles · menor es mejor")
+    ax.set_title("Escala 150 × 12   |   Experimento complementario posterior", loc="left",
+                 fontsize=15, pad=18, weight="bold", color="#173958")
+    fig.text(.04, .035, "Semillas 1–30 · Válidas/total entre paréntesis · Tope de 4.850 evaluaciones · Voraz determinista")
+    fig.tight_layout(rect=(.02,.08,.99,.98))
+    for ext in ("png", "svg"):
+        fig.savefig(out/f"escala_150x12.{ext}", dpi=220)
+    plt.close(fig)
 
 
 def graficar(out, casos, grupos, resumen, n):
