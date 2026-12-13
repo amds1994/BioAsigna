@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="795" viewBox="0 0 1200 795">
+<title>BioAsigna · Arquitectura del modo cognitivo</title>
+<defs>
+  <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#147b72"/></marker>
+  <style>
+    text{font:18px 'Segoe UI',sans-serif;fill:#27465f}
+    .titulo{font-size:32px;font-weight:700;fill:#113a58}
+    .h{font-size:21px;font-weight:700;fill:#103854}
+    .nota{font-size:16px;fill:#246763}
+    .link{stroke:#147b72;stroke-width:3;fill:none;marker-end:url(#p)}
+    rect{stroke:#c8d9df;stroke-width:1.5}
+  </style>
+</defs>
+<path fill="#f6fafb" d="M0 0H1200V795H0Z"/>
+<text x="45" y="58" class="titulo">BioAsigna · Ciclo de decisión y adaptación</text>
+<text x="45" y="92">Referencia humana · atención, memoria de trabajo y control metacognitivo</text>
+<g transform="translate(45 135)">
+<rect width="330" height="148" rx="12" fill="white"/>
+<text x="18" y="35" class="h">Entrada y eventos</text>
+<text x="18" y="68">Web con Pyodide o CLI</text>
+<text x="18" y="94">Instancia, semilla y tope</text>
+<text x="18" y="128" class="nota">core/api.py · JSON</text>
+</g>
+<g transform="translate(435 135)">
+<rect width="330" height="148" rx="12" fill="white"/>
+<text x="18" y="35" class="h">Percepción y atención</text>
+<text x="18" y="68">Validación y restricciones</text>
+<text x="18" y="94">Cambios, competencias y colas</text>
+<text x="18" y="128" class="nota">percepcion.py · model.py</text>
+</g>
+<g transform="translate(825 135)">
+<rect width="330" height="148" rx="12" fill="white"/>
+<text x="18" y="35" class="h">Memoria de experiencias</text>
+<text x="18" y="68">Perfil y presupuesto compatible</text>
+<text x="18" y="94">Recuperar tasa de mutación</text>
+<text x="18" y="128" class="nota">memoria.py · JSON versionado</text>
+</g>
+<g transform="translate(45 365)">
+<rect width="330" height="148" rx="12" fill="#def3ec"/>
+<text x="18" y="35" class="h">Supervisión</text>
+<text x="18" y="68">Factibilidad, costo y progreso</text>
+<text x="18" y="94">Cota, paciencia y presupuesto</text>
+<text x="18" y="128" class="nota">cognitive · supervisar</text>
+</g>
+<g transform="translate(435 365)">
+<rect width="330" height="148" rx="12" fill="white"/>
+<text x="18" y="35" class="h">Búsqueda genética</text>
+<text x="18" y="68">Torneo, cruce y mutación</text>
+<text x="18" y="94">Contar candidatos y reparaciones</text>
+<text x="18" y="128" class="nota">genetic_algorithm.py</text>
+</g>
+<g transform="translate(825 365)">
+<rect width="330" height="148" rx="12" fill="#def3ec"/>
+<text x="18" y="35" class="h">Memoria de trabajo</text>
+<text x="18" y="68">Parámetros y saldo disponible</text>
+<text x="18" y="94">Intentos y mejor solución válida</text>
+<text x="18" y="128" class="nota">cognitive · ejecutar</text>
+</g>
+<g transform="translate(45 595)">
+<rect width="330" height="148" rx="12" fill="white"/>
+<text x="18" y="35" class="h">Validación final</text>
+<text x="18" y="68">Conservar el mejor reparto</text>
+<text x="18" y="94">o informar el diagnóstico</text>
+<text x="18" y="128" class="nota">model.py · evaluar</text>
+</g>
+<g transform="translate(435 595)">
+<rect width="330" height="148" rx="12" fill="white"/>
+<text x="18" y="35" class="h">Recomendación</text>
+<text x="18" y="68">Estado, trazas y reasignaciones</text>
+<text x="18" y="94">Decisión final humana</text>
+<text x="18" y="128" class="nota">app.js · salida JSON</text>
+</g>
+<g transform="translate(825 595)">
+<rect width="330" height="148" rx="12" fill="white"/>
+<text x="18" y="35" class="h">Registro de experiencia</text>
+<text x="18" y="68">Solo resultados factibles</text>
+<text x="18" y="94">Sin guardar asignaciones</text>
+<text x="18" y="128" class="nota">localStorage o JSON de CLI</text>
+</g>
+<path class="link" d="M375 209H432"/>
+<path class="link" d="M765 209H822"/>
+<path class="link" d="M990 283V362"/>
+<path class="link" d="M825 439H768"/>
+<path class="link" d="M435 439H378"/>
+<path class="link" d="M210 513V592"/>
+<path class="link" d="M375 669H432"/>
+<path class="link" d="M765 669H822"/>
+<path class="link" d="M200 365V329H602V362"/>
+<path class="link" d="M1155 667H1180V209H1158"/>
+<path class="link" d="M476 283V302H22V662H42"/>
+<text x="235" y="355" class="nota">Reintento con mutación ajustada</text>
+<text x="50" y="295" class="nota">Infactibilidad demostrada</text>
+<text x="50" y="558" class="nota">Cierre</text>
+<text x="835" y="330" class="nota">Tasa recuperada o inicial</text>
+<text x="45" y="778" class="nota">Experimento · 4.850 evaluaciones como máximo por método y semilla · memoria inicial congelada</text>
+</svg>
