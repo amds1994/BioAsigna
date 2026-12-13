@@ -1,0 +1,8 @@
+modo,validas,mediana_J,mediana_reasignadas,minimo,maximo,mediana_por_ausencia,mediana_otras
+original,30,0.42408049999999997,86.0,79,93,21.0,66.0
+cognitivo,30,0.412545,86.0,78,90,21.0,65.0
+voraz,30,0.412545,84.0,84,84,21.0,63.0
+local,30,0.412545,85.5,80,91,20.0,64.5
+tamano,30,0.412545,86.5,78,92,21.0,66.0
+sin_memoria,30,0.412545,87.0,78,92,21.0,66.0
+sin_meta,30,0.412545,86.5,78,92,21.0,66.0
