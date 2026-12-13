@@ -1,0 +1,8311 @@
+{
+  "evaluacion": {
+    "E01": {
+      "funcionarios": [
+        {
+          "id": "F1",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 39
+        },
+        {
+          "id": "F2",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 42
+        },
+        {
+          "id": "F3",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 40
+        },
+        {
+          "id": "F4",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 37
+        },
+        {
+          "id": "F5",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 37
+        },
+        {
+          "id": "F6",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 41
+        },
+        {
+          "id": "F7",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 43
+        },
+        {
+          "id": "F8",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 38
+        },
+        {
+          "id": "F9",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 39
+        },
+        {
+          "id": "F10",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 43
+        }
+      ],
+      "solicitudes": [
+        {
+          "id": "S001",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S002",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S003",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S004",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S005",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S006",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S007",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S008",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S009",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S010",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S011",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S012",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S013",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S014",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S015",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S016",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S017",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S018",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S019",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S020",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S021",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S022",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S023",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S024",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S025",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S026",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S027",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S028",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S029",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S030",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S031",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S032",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S033",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S034",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S035",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S036",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S037",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S038",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S039",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S040",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S041",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S042",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S043",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S044",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S045",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S046",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S047",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S048",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S049",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S050",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S051",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S052",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S053",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S054",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S055",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S056",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S057",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S058",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S059",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S060",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S061",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S062",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S063",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S064",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S065",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S066",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S067",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S068",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S069",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S070",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S071",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S072",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S073",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S074",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S075",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S076",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S077",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S078",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S079",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S080",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S081",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S082",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S083",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S084",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S085",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S086",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S087",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S088",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S089",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S090",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S091",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S092",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S093",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S094",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S095",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S096",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S097",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S098",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S099",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S100",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        }
+      ]
+    },
+    "E02": {
+      "funcionarios": [
+        {
+          "id": "F1",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 39
+        },
+        {
+          "id": "F2",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 42
+        },
+        {
+          "id": "F3",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 40
+        },
+        {
+          "id": "F4",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 37
+        },
+        {
+          "id": "F5",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 37
+        },
+        {
+          "id": "F6",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 41
+        },
+        {
+          "id": "F7",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 43
+        },
+        {
+          "id": "F8",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 38
+        },
+        {
+          "id": "F9",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 39
+        },
+        {
+          "id": "F10",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 43
+        }
+      ],
+      "solicitudes": [
+        {
+          "id": "S001",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S002",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S003",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S004",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S005",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S006",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S007",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S008",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S009",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S010",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S011",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S012",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S013",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S014",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S015",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S016",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S017",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S018",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S019",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S020",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S021",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S022",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S023",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S024",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S025",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S026",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S027",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S028",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S029",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S030",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S031",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S032",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S033",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S034",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S035",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S036",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S037",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S038",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S039",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S040",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S041",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S042",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S043",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S044",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S045",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S046",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S047",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S048",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S049",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S050",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S051",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S052",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S053",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S054",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S055",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S056",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S057",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S058",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S059",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S060",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S061",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S062",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S063",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S064",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S065",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S066",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S067",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S068",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S069",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S070",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S071",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S072",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S073",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S074",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S075",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S076",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S077",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S078",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S079",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S080",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S081",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S082",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S083",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S084",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S085",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S086",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S087",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S088",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S089",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S090",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S091",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S092",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S093",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S094",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S095",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S096",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S097",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S098",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S099",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S100",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S101",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S102",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S103",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S104",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S105",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S106",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S107",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S108",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S109",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S110",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S111",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S112",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S113",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S114",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S115",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S116",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S117",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S118",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S119",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S120",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S121",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S122",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S123",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S124",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S125",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S126",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S127",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S128",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S129",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S130",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S131",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S132",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S133",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S134",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S135",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S136",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S137",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S138",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S139",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S140",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S141",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S142",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S143",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S144",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S145",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S146",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S147",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S148",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S149",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S150",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        }
+      ]
+    },
+    "E03": {
+      "funcionarios": [
+        {
+          "id": "F1",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 0
+        },
+        {
+          "id": "F2",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 3,
+          "capacidad": 0
+        },
+        {
+          "id": "F3",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 42
+        },
+        {
+          "id": "F4",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 40
+        },
+        {
+          "id": "F5",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 2,
+          "capacidad": 37
+        },
+        {
+          "id": "F6",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 37
+        },
+        {
+          "id": "F7",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 41
+        },
+        {
+          "id": "F8",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 3,
+          "capacidad": 43
+        },
+        {
+          "id": "F9",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 38
+        },
+        {
+          "id": "F10",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 39
+        }
+      ],
+      "solicitudes": [
+        {
+          "id": "S001",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S002",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S003",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S004",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S005",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S006",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S007",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S008",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S009",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S010",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S011",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S012",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S013",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S014",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S015",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S016",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S017",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S018",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S019",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S020",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S021",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S022",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S023",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S024",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S025",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S026",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S027",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S028",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S029",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S030",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S031",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S032",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S033",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S034",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S035",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S036",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S037",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S038",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S039",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S040",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S041",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S042",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S043",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S044",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S045",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S046",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S047",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S048",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S049",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S050",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S051",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S052",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S053",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S054",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S055",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S056",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S057",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S058",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S059",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S060",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S061",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S062",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S063",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S064",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S065",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S066",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S067",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S068",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S069",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S070",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S071",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S072",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S073",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S074",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S075",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S076",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S077",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S078",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S079",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S080",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S081",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S082",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S083",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S084",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S085",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S086",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S087",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S088",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S089",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S090",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S091",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S092",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S093",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S094",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S095",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S096",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S097",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S098",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S099",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S100",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        }
+      ]
+    },
+    "E04": {
+      "funcionarios": [
+        {
+          "id": "F1",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 39
+        },
+        {
+          "id": "F2",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 42
+        },
+        {
+          "id": "F3",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 40
+        },
+        {
+          "id": "F4",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 37
+        },
+        {
+          "id": "F5",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 37
+        },
+        {
+          "id": "F6",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 41
+        },
+        {
+          "id": "F7",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 43
+        },
+        {
+          "id": "F8",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 38
+        },
+        {
+          "id": "F9",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 39
+        },
+        {
+          "id": "F10",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 43
+        }
+      ],
+      "solicitudes": [
+        {
+          "id": "S001",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S002",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S003",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S004",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S005",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S006",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S007",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S008",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S009",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S010",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S011",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S012",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S013",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S014",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S015",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S016",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S017",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S018",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S019",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S020",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S021",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S022",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S023",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S024",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S025",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S026",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S027",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S028",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S029",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S030",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S031",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S032",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S033",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S034",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S035",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S036",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S037",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S038",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S039",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S040",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S041",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S042",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S043",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S044",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S045",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S046",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S047",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S048",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S049",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S050",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S051",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S052",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S053",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S054",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S055",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S056",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S057",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S058",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S059",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S060",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S061",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S062",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S063",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S064",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S065",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S066",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S067",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S068",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S069",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S070",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S071",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S072",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S073",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S074",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S075",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S076",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S077",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S078",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S079",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S080",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S081",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S082",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S083",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S084",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S085",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S086",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S087",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S088",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S089",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S090",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S091",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S092",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S093",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S094",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S095",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S096",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S097",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S098",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S099",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S100",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        }
+      ]
+    },
+    "E05": {
+      "funcionarios": [
+        {
+          "id": "F1",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 0
+        },
+        {
+          "id": "F2",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 3,
+          "capacidad": 0
+        },
+        {
+          "id": "F3",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 42
+        },
+        {
+          "id": "F4",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 40
+        },
+        {
+          "id": "F5",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 2,
+          "capacidad": 37
+        },
+        {
+          "id": "F6",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 37
+        },
+        {
+          "id": "F7",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 41
+        },
+        {
+          "id": "F8",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 3,
+          "capacidad": 43
+        },
+        {
+          "id": "F9",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 38
+        },
+        {
+          "id": "F10",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 39
+        }
+      ],
+      "solicitudes": [
+        {
+          "id": "S001",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S002",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S003",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S004",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S005",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S006",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S007",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S008",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S009",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S010",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S011",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S012",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S013",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S014",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S015",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S016",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S017",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S018",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S019",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S020",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S021",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S022",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S023",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S024",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S025",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S026",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S027",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S028",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S029",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S030",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S031",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S032",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S033",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S034",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S035",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S036",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S037",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S038",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S039",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S040",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S041",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S042",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S043",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S044",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S045",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S046",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S047",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S048",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S049",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S050",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S051",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S052",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S053",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S054",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S055",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S056",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S057",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S058",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S059",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S060",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S061",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S062",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S063",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S064",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S065",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S066",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S067",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S068",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S069",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S070",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S071",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S072",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S073",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S074",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S075",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S076",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S077",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S078",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S079",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S080",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S081",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S082",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S083",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S084",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S085",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S086",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S087",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S088",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S089",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S090",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S091",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S092",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S093",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S094",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S095",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S096",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S097",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S098",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S099",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S100",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S101",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S102",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S103",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S104",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S105",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S106",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S107",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S108",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S109",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S110",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S111",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S112",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S113",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S114",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S115",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S116",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S117",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S118",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S119",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S120",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S121",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S122",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S123",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S124",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S125",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S126",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S127",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S128",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S129",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S130",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S131",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S132",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S133",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S134",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S135",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S136",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S137",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S138",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S139",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S140",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S141",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S142",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S143",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S144",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S145",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S146",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S147",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S148",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S149",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S150",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S151",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S152",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S153",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S154",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S155",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S156",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S157",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S158",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S159",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S160",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S161",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S162",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S163",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S164",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S165",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S166",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S167",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S168",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S169",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S170",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S171",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S172",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S173",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S174",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S175",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S176",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S177",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S178",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S179",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S180",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S181",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S182",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S183",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S184",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S185",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S186",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S187",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S188",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S189",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S190",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S191",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S192",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S193",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S194",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S195",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S196",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S197",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S198",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S199",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S200",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S201",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S202",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S203",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S204",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S205",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S206",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S207",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S208",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S209",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S210",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S211",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S212",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S213",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S214",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S215",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S216",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S217",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S218",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S219",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S220",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S221",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S222",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S223",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S224",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S225",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S226",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S227",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S228",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S229",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S230",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S231",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S232",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S233",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S234",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S235",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S236",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S237",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S238",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S239",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S240",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S241",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S242",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S243",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S244",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S245",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S246",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S247",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S248",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S249",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S250",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        }
+      ]
+    },
+    "E06": {
+      "funcionarios": [
+        {
+          "id": "F1",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 40
+        },
+        {
+          "id": "F2",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 43
+        },
+        {
+          "id": "F3",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 38
+        },
+        {
+          "id": "F4",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 38
+        },
+        {
+          "id": "F5",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 41
+        },
+        {
+          "id": "F6",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 42
+        },
+        {
+          "id": "F7",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 38
+        },
+        {
+          "id": "F8",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 42
+        },
+        {
+          "id": "F9",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 38
+        },
+        {
+          "id": "F10",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 41
+        }
+      ],
+      "solicitudes": [
+        {
+          "id": "S001",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S002",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S003",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S004",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S005",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S006",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S007",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S008",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S009",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S010",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S011",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S012",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S013",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S014",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S015",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S016",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S017",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S018",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S019",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S020",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S021",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S022",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S023",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S024",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S025",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S026",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S027",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S028",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S029",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S030",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S031",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S032",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S033",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S034",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S035",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S036",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S037",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S038",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S039",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S040",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S041",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S042",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S043",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S044",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S045",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S046",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S047",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S048",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S049",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S050",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S051",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S052",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S053",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S054",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S055",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S056",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S057",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S058",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S059",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S060",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S061",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S062",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S063",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S064",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S065",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S066",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S067",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S068",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S069",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S070",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S071",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S072",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S073",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S074",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S075",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S076",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S077",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S078",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S079",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S080",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S081",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S082",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S083",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S084",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S085",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S086",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S087",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S088",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S089",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S090",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S091",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S092",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S093",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S094",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S095",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S096",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S097",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S098",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S099",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S100",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S101",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S102",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S103",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S104",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S105",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        }
+      ]
+    },
+    "E07": {
+      "funcionarios": [
+        {
+          "id": "F1",
+          "competencias": [
+            "T1",
+            "T2",
+            "T3"
+          ],
+          "capacidad": 60,
+          "pendiente": 20
+        },
+        {
+          "id": "F2",
+          "competencias": [
+            "T2",
+            "T4"
+          ],
+          "capacidad": 50,
+          "pendiente": 10
+        },
+        {
+          "id": "F3",
+          "competencias": [
+            "T3",
+            "T5"
+          ],
+          "capacidad": 40,
+          "pendiente": 15
+        },
+        {
+          "id": "F4",
+          "competencias": [
+            "T1",
+            "T5"
+          ],
+          "capacidad": 30,
+          "pendiente": 5
+        },
+        {
+          "id": "F5",
+          "competencias": [
+            "T4"
+          ],
+          "capacidad": 24,
+          "pendiente": 18
+        },
+        {
+          "id": "F6",
+          "competencias": [
+            "T2",
+            "T5"
+          ],
+          "capacidad": 20,
+          "pendiente": 4
+        }
+      ],
+      "solicitudes": [
+        {
+          "id": "S001",
+          "tematica": "T1",
+          "esfuerzo": 1.5,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S002",
+          "tematica": "T3",
+          "esfuerzo": 3.5,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S003",
+          "tematica": "T2",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S004",
+          "tematica": "T3",
+          "esfuerzo": 1.5,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S005",
+          "tematica": "T2",
+          "esfuerzo": 3.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S006",
+          "tematica": "T1",
+          "esfuerzo": 2.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S007",
+          "tematica": "T2",
+          "esfuerzo": 3.5,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S008",
+          "tematica": "T1",
+          "esfuerzo": 4,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S009",
+          "tematica": "T1",
+          "esfuerzo": 3.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S010",
+          "tematica": "T1",
+          "esfuerzo": 3.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S011",
+          "tematica": "T3",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S012",
+          "tematica": "T1",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S013",
+          "tematica": "T3",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S014",
+          "tematica": "T1",
+          "esfuerzo": 2.5,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S015",
+          "tematica": "T2",
+          "esfuerzo": 3.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S016",
+          "tematica": "T5",
+          "esfuerzo": 5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S017",
+          "tematica": "T2",
+          "esfuerzo": 4,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S018",
+          "tematica": "T2",
+          "esfuerzo": 2.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S019",
+          "tematica": "T1",
+          "esfuerzo": 3.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S020",
+          "tematica": "T4",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S021",
+          "tematica": "T4",
+          "esfuerzo": 4,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S022",
+          "tematica": "T5",
+          "esfuerzo": 3.5,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S023",
+          "tematica": "T3",
+          "esfuerzo": 3.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S024",
+          "tematica": "T2",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S025",
+          "tematica": "T4",
+          "esfuerzo": 2.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S026",
+          "tematica": "T5",
+          "esfuerzo": 2.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S027",
+          "tematica": "T3",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S028",
+          "tematica": "T1",
+          "esfuerzo": 2.5,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S029",
+          "tematica": "T4",
+          "esfuerzo": 3.5,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S030",
+          "tematica": "T1",
+          "esfuerzo": 1.5,
+          "prioridad": "Baja"
+        }
+      ]
+    },
+    "E08": {
+      "funcionarios": [
+        {
+          "id": "F1",
+          "competencias": [
+            "T1",
+            "T2"
+          ],
+          "capacidad": 40,
+          "pendiente": 10
+        },
+        {
+          "id": "F2",
+          "competencias": [
+            "T2",
+            "T3"
+          ],
+          "capacidad": 40,
+          "pendiente": 6
+        },
+        {
+          "id": "F3",
+          "competencias": [
+            "T3",
+            "T4"
+          ],
+          "capacidad": 35,
+          "pendiente": 12
+        },
+        {
+          "id": "F4",
+          "competencias": [
+            "T4",
+            "T1"
+          ],
+          "capacidad": 45,
+          "pendiente": 8
+        },
+        {
+          "id": "F5",
+          "competencias": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "capacidad": 30,
+          "pendiente": 4
+        }
+      ],
+      "solicitudes": [
+        {
+          "id": "S001",
+          "tematica": "T1",
+          "esfuerzo": 3.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S002",
+          "tematica": "T1",
+          "esfuerzo": 2.5,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S003",
+          "tematica": "T4",
+          "esfuerzo": 5,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S004",
+          "tematica": "T4",
+          "esfuerzo": 2.5,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S005",
+          "tematica": "T1",
+          "esfuerzo": 1.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S006",
+          "tematica": "T1",
+          "esfuerzo": 5,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S007",
+          "tematica": "T4",
+          "esfuerzo": 3.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S008",
+          "tematica": "T3",
+          "esfuerzo": 3.5,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S009",
+          "tematica": "T3",
+          "esfuerzo": 4,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S010",
+          "tematica": "T1",
+          "esfuerzo": 3.5,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S011",
+          "tematica": "T3",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S012",
+          "tematica": "T3",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S013",
+          "tematica": "T3",
+          "esfuerzo": 3.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S014",
+          "tematica": "T1",
+          "esfuerzo": 4,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S015",
+          "tematica": "T4",
+          "esfuerzo": 1.5,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S016",
+          "tematica": "T4",
+          "esfuerzo": 4,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S017",
+          "tematica": "T3",
+          "esfuerzo": 4,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S018",
+          "tematica": "T4",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S019",
+          "tematica": "T2",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S020",
+          "tematica": "T1",
+          "esfuerzo": 4,
+          "prioridad": "Media"
+        }
+      ]
+    },
+    "EX": {
+      "funcionarios": [
+        {
+          "id": "F1",
+          "competencias": [
+            "T1",
+            "T2"
+          ],
+          "capacidad": 10,
+          "pendiente": 0
+        },
+        {
+          "id": "F2",
+          "competencias": [
+            "T2",
+            "T3"
+          ],
+          "capacidad": 10,
+          "pendiente": 0
+        },
+        {
+          "id": "F3",
+          "competencias": [
+            "T1",
+            "T3"
+          ],
+          "capacidad": 10,
+          "pendiente": 0
+        }
+      ],
+      "solicitudes": [
+        {
+          "id": "S001",
+          "tematica": "T1",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S002",
+          "tematica": "T2",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S003",
+          "tematica": "T3",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S004",
+          "tematica": "T1",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S005",
+          "tematica": "T2",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S006",
+          "tematica": "T3",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        }
+      ]
+    }
+  },
+  "calibracion": [
+    {
+      "funcionarios": [
+        {
+          "id": "F1",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 42
+        },
+        {
+          "id": "F2",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 3,
+          "capacidad": 38
+        },
+        {
+          "id": "F3",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 39
+        },
+        {
+          "id": "F4",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 38
+        },
+        {
+          "id": "F5",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 3,
+          "capacidad": 39
+        },
+        {
+          "id": "F6",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 42
+        },
+        {
+          "id": "F7",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 37
+        },
+        {
+          "id": "F8",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 3,
+          "capacidad": 40
+        },
+        {
+          "id": "F9",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 43
+        },
+        {
+          "id": "F10",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 38
+        }
+      ],
+      "solicitudes": [
+        {
+          "id": "S001",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S002",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S003",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S004",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S005",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S006",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S007",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S008",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S009",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S010",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S011",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S012",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S013",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S014",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S015",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S016",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S017",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S018",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S019",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S020",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S021",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S022",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S023",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S024",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S025",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S026",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S027",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S028",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S029",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S030",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S031",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S032",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S033",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S034",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S035",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S036",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S037",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S038",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S039",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S040",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S041",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S042",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S043",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S044",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S045",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S046",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S047",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S048",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S049",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S050",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S051",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S052",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S053",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S054",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S055",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S056",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S057",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S058",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S059",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S060",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S061",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S062",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S063",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S064",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S065",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S066",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S067",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S068",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S069",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S070",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S071",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S072",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S073",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S074",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S075",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S076",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S077",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S078",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S079",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S080",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S081",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S082",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S083",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S084",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S085",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S086",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S087",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S088",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S089",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S090",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S091",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S092",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S093",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S094",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S095",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S096",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S097",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S098",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        }
+      ]
+    },
+    {
+      "funcionarios": [
+        {
+          "id": "F1",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 38
+        },
+        {
+          "id": "F2",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 3,
+          "capacidad": 42
+        },
+        {
+          "id": "F3",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 40
+        },
+        {
+          "id": "F4",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 43
+        },
+        {
+          "id": "F5",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 4,
+          "capacidad": 41
+        },
+        {
+          "id": "F6",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 38
+        },
+        {
+          "id": "F7",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 38
+        },
+        {
+          "id": "F8",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 42
+        },
+        {
+          "id": "F9",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 43
+        },
+        {
+          "id": "F10",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 42
+        }
+      ],
+      "solicitudes": [
+        {
+          "id": "S001",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S002",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S003",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S004",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S005",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S006",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S007",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S008",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S009",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S010",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S011",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S012",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S013",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S014",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S015",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S016",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S017",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S018",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S019",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S020",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S021",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S022",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S023",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S024",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S025",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S026",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S027",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S028",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S029",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S030",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S031",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S032",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S033",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S034",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S035",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S036",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S037",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S038",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S039",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S040",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S041",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S042",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S043",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S044",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S045",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S046",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S047",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S048",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S049",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S050",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S051",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S052",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S053",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S054",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S055",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S056",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S057",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S058",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S059",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S060",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S061",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S062",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S063",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S064",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S065",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S066",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S067",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S068",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S069",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S070",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S071",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S072",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S073",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S074",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S075",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S076",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S077",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S078",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S079",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S080",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S081",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S082",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S083",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S084",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S085",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S086",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S087",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S088",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S089",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S090",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S091",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S092",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S093",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S094",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S095",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S096",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S097",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S098",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S099",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S100",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S101",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S102",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S103",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S104",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S105",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S106",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S107",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S108",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S109",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S110",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S111",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S112",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S113",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S114",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S115",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S116",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S117",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S118",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S119",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S120",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S121",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S122",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S123",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S124",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S125",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S126",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S127",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S128",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S129",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S130",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S131",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S132",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S133",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S134",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S135",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S136",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S137",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S138",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S139",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S140",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S141",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S142",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S143",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S144",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S145",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S146",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S147",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S148",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        }
+      ]
+    },
+    {
+      "funcionarios": [
+        {
+          "id": "F1",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 0
+        },
+        {
+          "id": "F2",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 2,
+          "capacidad": 0
+        },
+        {
+          "id": "F3",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 3,
+          "capacidad": 42
+        },
+        {
+          "id": "F4",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 2,
+          "capacidad": 40
+        },
+        {
+          "id": "F5",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 3,
+          "capacidad": 38
+        },
+        {
+          "id": "F6",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 37
+        },
+        {
+          "id": "F7",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 42
+        },
+        {
+          "id": "F8",
+          "competencias": [
+            "A",
+            "B"
+          ],
+          "pendiente": 1,
+          "capacidad": 37
+        },
+        {
+          "id": "F9",
+          "competencias": [
+            "B",
+            "C"
+          ],
+          "pendiente": 1,
+          "capacidad": 42
+        },
+        {
+          "id": "F10",
+          "competencias": [
+            "A",
+            "B",
+            "C"
+          ],
+          "pendiente": 4,
+          "capacidad": 40
+        }
+      ],
+      "solicitudes": [
+        {
+          "id": "S001",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S002",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S003",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S004",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S005",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S006",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S007",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S008",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S009",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S010",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S011",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S012",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S013",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S014",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S015",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S016",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S017",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S018",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S019",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S020",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S021",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S022",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S023",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S024",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S025",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S026",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S027",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S028",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S029",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S030",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S031",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S032",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S033",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S034",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S035",
+          "tematica": "B",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S036",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S037",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S038",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S039",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S040",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S041",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S042",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S043",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S044",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S045",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S046",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S047",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S048",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S049",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S050",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S051",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S052",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S053",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S054",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S055",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S056",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S057",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S058",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S059",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S060",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S061",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S062",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S063",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S064",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S065",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S066",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S067",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S068",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S069",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S070",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S071",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S072",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S073",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S074",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S075",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S076",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S077",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S078",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S079",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S080",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S081",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S082",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S083",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S084",
+          "tematica": "A",
+          "esfuerzo": 1,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S085",
+          "tematica": "B",
+          "esfuerzo": 1,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S086",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S087",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S088",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S089",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S090",
+          "tematica": "A",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S091",
+          "tematica": "C",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S092",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S093",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S094",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S095",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S096",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S097",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Media"
+        },
+        {
+          "id": "S098",
+          "tematica": "A",
+          "esfuerzo": 3,
+          "prioridad": "Baja"
+        },
+        {
+          "id": "S099",
+          "tematica": "C",
+          "esfuerzo": 1,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S100",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S101",
+          "tematica": "B",
+          "esfuerzo": 2,
+          "prioridad": "Alta"
+        },
+        {
+          "id": "S102",
+          "tematica": "C",
+          "esfuerzo": 3,
+          "prioridad": "Media"
+        }
+      ]
+    }
+  ],
+  "previo": {
+    "E02": "E01",
+    "E03": "E01",
+    "E04": "E01"
+  }
+}
