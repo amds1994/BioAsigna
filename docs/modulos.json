@@ -1,0 +1,12 @@
+[
+  "__init__.py",
+  "api.py",
+  "baselines.py",
+  "cognitive/__init__.py",
+  "cognitive/memoria.py",
+  "cognitive/percepcion.py",
+  "constructivo.py",
+  "escenarios.py",
+  "genetic_algorithm.py",
+  "model.py"
+]

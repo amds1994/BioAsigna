@@ -1,0 +1,18 @@
+Motor Python listo (8.6 s de carga).
+btnEjecutar factible 0.460148 4850 undefined
+CPython = Pyodide salvo tiempos original
+btnEjecutar factible 0.46034 4850 false
+CPython = Pyodide salvo tiempos cognitivo
+Motor Python listo (7.0 s de carga).
+btnEjecutar factible 0.460921 4850 true
+btnEjecutar factible 0.328059 4850 false
+btnCambiosEscenario factible 0.466974 4850 false
+16 de las 20 solicitudes que ya existían cambiaron de responsable: S001, S002, S004, S005, S006, S007, S008, S009, S010, S011, S012, S013, S014, S015, S017, S019. Las filas resaltadas en la asignación muestran los cambios.
+btnEjecutar infactible_demostrada null 0 false
+btnEjecutar factible 0.328059 4850 false
+CPython = Pyodide salvo tiempos comparar
+btnEjecutar factible 0.323825 4855 undefined
+btnEjecutar factible 0.328059 4850 false
+btnEjecutar factible 0.334204 4850 true
+btnEjecutar factible 0.328059 4850 false
+Chrome 159.0.8154.58  · consola limpia, validación, persistencia, borrado, cuota y vista móvil OK

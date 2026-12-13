@@ -6,14 +6,19 @@ dentro de la carpeta publicada. Ejecutar tras cambiar core/ o los escenarios:
     python build_web.py
     python -m http.server --directory docs 8000     # y abrir http://localhost:8000
 """
-import os
+import json
 import shutil
+from pathlib import Path
 
-RAIZ = os.path.dirname(os.path.abspath(__file__))
-destino = os.path.join(RAIZ, "docs", "core")
-os.makedirs(destino, exist_ok=True)
-for nombre in os.listdir(os.path.join(RAIZ, "core")):
-    if nombre.endswith(".py"):
-        shutil.copy2(os.path.join(RAIZ, "core", nombre), os.path.join(destino, nombre))
-shutil.copy2(os.path.join(RAIZ, "data", "scenarios.json"), os.path.join(RAIZ, "docs", "scenarios.json"))
-print("docs/ actualizado con core/*.py y scenarios.json")
+raiz = Path(__file__).resolve().parent
+docs = raiz / "docs"
+archivos = []
+for fuente in sorted((raiz / "core").rglob("*.py")):
+    destino = docs / fuente.relative_to(raiz)
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(fuente, destino)
+    archivos.append(fuente.relative_to(raiz / "core").as_posix())
+(docs / "modulos.json").write_text(json.dumps(archivos, indent=2) + "\n", encoding="utf8")
+shutil.copyfile(raiz / "data/scenarios.json", docs / "scenarios.json")
+(docs / ".nojekyll").touch(exist_ok=True)
+print(len(archivos), "módulos sincronizados con escenarios y manifiesto")

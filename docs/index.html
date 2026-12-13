@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agente bioinspirado: reparto equilibrado de solicitudes</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:,">
+<title>BioAsigna · Reparto de solicitudes</title>
+<link rel="stylesheet" href="styles.css?v=4.0.0">
 </head>
 <body>
 <header class="cabecera">
   <div class="contenedor">
-    <p class="curso">Computación Bioinspirada · NRC 69891 · Actividad 2</p>
-    <h1>Agente bioinspirado para repartir solicitudes de forma equilibrada</h1>
-    <p class="sub">Un algoritmo genético propone qué funcionario atiende cada solicitud, respeta competencias y capacidad, y vuelve a optimizar cuando cambia el entorno.</p>
+    <p class="curso">Computación Bioinspirada · Actividad 4</p>
+    <h1>BioAsigna · Reparto de solicitudes</h1>
+    <p class="sub">Compara estrategias de asignación y revisa cómo cambia la carga de trabajo ante una ausencia o un aumento de demanda.</p>
   </div>
 </header>
 
@@ -20,7 +21,8 @@
 
   <details class="tarjeta" id="biologia">
     <summary>¿Qué sistema biológico imita?</summary>
-    <p>La <strong>evolución por selección natural</strong>. Una población de repartos candidatos compite: los de menor costo <em>J</em> se seleccionan por torneo, se cruzan (intercambian segmentos) y mutan (cambian de responsable una solicitud). Los dos mejores se conservan (elitismo).</p>
+    <p>El modo cognitivo toma como referencia la atención humana, la memoria de trabajo y el monitoreo y control metacognitivo. Selecciona restricciones, recupera tasas de mutación y revisa el progreso de la búsqueda.</p>
+    <p>El motor se inspira en la <strong>evolución por selección natural</strong>. Una población de repartos candidatos compite: los de menor costo <em>J</em> se seleccionan por torneo, se cruzan (intercambian segmentos) y mutan (cambian de responsable una solicitud). Por defecto conserva los dos mejores.</p>
     <p class="nota">Límites de la analogía: es un algoritmo genético, no una red neuronal ni aprendizaje por refuerzo. Volver a optimizar tras un cambio no es aprendizaje continuo.</p>
   </details>
 
@@ -32,6 +34,21 @@
       </label>
     </div>
     <p id="descEscenario" class="nota"></p>
+    <div class="fila control">
+      <label class="campo">Estrategia
+        <select id="modo">
+          <option value="original">AG original con tope</option>
+          <option value="historico">AG original sin tope</option>
+          <option value="cognitivo">Cognitivo</option>
+          <option value="comparar">Comparar estrategias</option>
+        </select>
+      </label>
+      <label class="campo">Tope de evaluaciones<input type="number" min="1" max="100000" value="4850" id="presupuesto"></label>
+      <label><input type="checkbox" id="memoria" checked> Memoria</label>
+      <label><input type="checkbox" id="meta" checked> Supervisión</label>
+      <button id="limpiar">Borrar historial</button>
+    </div>
+    <p class="nota" id="avisoMemoria" role="status"></p>
     <div class="fila params">
       <label class="campo">Semilla<input id="p_semilla" type="number" value="42" step="1"></label>
       <label class="campo">Población<input id="p_poblacion" type="number" value="50" min="2" step="1"></label>
@@ -78,12 +95,17 @@
 
   <section id="resultados" class="tarjeta" aria-labelledby="t-res" hidden>
     <h2 id="t-res">3. Resultado</h2>
+    <p class="nota" id="parametrosUsados"></p>
     <div id="estadoResultado" role="status"></div>
     <ul id="advertencias" class="advertencias"></ul>
     <div id="kpis" class="kpis"></div>
 
+    <div id="seguimiento" hidden>
+      <h3>Decisiones del modo cognitivo</h3>
+      <div class="tabla-envoltura"><table id="traza"></table></div>
+    </div>
     <div id="bloqueComparacion">
-      <h3>Algoritmo genético frente a la referencia voraz</h3>
+      <h3>Comparación de estrategias</h3>
       <div class="tabla-envoltura"><table id="tablaComparacion"></table></div>
       <p id="textoComparacion" class="nota"></p>
     </div>
@@ -101,6 +123,8 @@
     <h3>Convergencia del algoritmo genético</h3>
     <div id="graficoConvergencia" class="graficos"></div>
 
+    <h3>Colas por prioridad</h3>
+    <div class="tabla-envoltura alta"><table id="colas"></table></div>
     <h3>Asignación propuesta</h3>
     <div class="tabla-envoltura alta"><table id="tablaAsignacion"></table></div>
 
@@ -122,6 +146,6 @@
   <p>Motor: Python (biblioteca estándar) ejecutado en el navegador con Pyodide. Sin servidor ni datos reales. Código y pruebas en el repositorio del proyecto.</p>
 </footer>
 
-<script src="app.js"></script>
+<script src="app.js?v=4.0.0"></script>
 </body>
 </html>
