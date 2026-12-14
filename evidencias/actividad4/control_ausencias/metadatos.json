@@ -1,0 +1,12 @@
+{
+  "sha": "6971e317bf8801b92aeedc863f0f234f1fe4d772",
+  "fecha": "2026-12-12T21:11:56.081538-05:00",
+  "motivo": "Control posterior al detectar cambios simultáneos en E03. Fuera del análisis principal.",
+  "python": "3.13.7",
+  "semillas": 30,
+  "procesos": 3,
+  "presupuesto": 4850,
+  "memoria": "experimento/memoria.json",
+  "verificaciones_E01": 210,
+  "corridas_ausencias": 210
+}

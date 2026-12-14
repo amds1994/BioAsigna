@@ -1,0 +1,35 @@
+{
+  "complementario": true,
+  "escenario": "escala_150x12",
+  "sha": "71c7dd71d53a06c47638c9ecf76b60d78df86d39",
+  "sha_principal": "640ceb70b69eb9545a6a92dd0a580cec60f88fce",
+  "motivo": "Añadido después del cierre de la etapa 3, a solicitud del estudiante. Análisis separado.",
+  "fecha": "2026-12-12T21:03:59.907157-05:00",
+  "python": "3.13.7",
+  "plataforma": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 58 Stepping 9, GenuineIntel",
+  "logicos": 4,
+  "procesos": 3,
+  "segundos": 49.175645900017116,
+  "semillas": 30,
+  "modos": [
+    "original",
+    "cognitivo",
+    "voraz",
+    "local",
+    "tamano",
+    "sin_memoria",
+    "sin_meta"
+  ],
+  "presupuesto": 4850,
+  "parametros": {
+    "poblacion": 50,
+    "generaciones": 100,
+    "p_cruce": 0.8,
+    "p_mutacion": 0.05,
+    "torneo": 3,
+    "elitismo": 2,
+    "semilla": 42
+  },
+  "memoria_sha256": "2f8920e988789e77c8de4369b19917d351fd3eda755cb82fd4ca1c862a2494a6"
+}

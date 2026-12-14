@@ -1,0 +1,69 @@
+{
+  "algoritmo": "exacto",
+  "semilla": null,
+  "advertencias": [],
+  "sobrecarga_previa": 0.0,
+  "evaluaciones": 64,
+  "reparaciones": 0,
+  "tiempo_s": 0.0007,
+  "historial": [],
+  "asignacion": {
+    "S001": "F1",
+    "S002": "F1",
+    "S003": "F2",
+    "S004": "F3",
+    "S005": "F2",
+    "S006": "F3"
+  },
+  "mejor_intento": null,
+  "colas": {
+    "F1": [
+      "S001",
+      "S002"
+    ],
+    "F2": [
+      "S005",
+      "S003"
+    ],
+    "F3": [
+      "S004",
+      "S006"
+    ]
+  },
+  "J": 0.3,
+  "max_u": 0.5,
+  "sigma_u": 0.0,
+  "max_u_receptores": 0.5,
+  "exceso": 0.0,
+  "razones": [],
+  "cargas": [
+    {
+      "id": "F1",
+      "activo": true,
+      "capacidad": 10.0,
+      "pendiente": 0.0,
+      "residual": 10.0,
+      "nueva": 5.0,
+      "ocupacion": 0.5
+    },
+    {
+      "id": "F2",
+      "activo": true,
+      "capacidad": 10.0,
+      "pendiente": 0.0,
+      "residual": 10.0,
+      "nueva": 5.0,
+      "ocupacion": 0.5
+    },
+    {
+      "id": "F3",
+      "activo": true,
+      "capacidad": 10.0,
+      "pendiente": 0.0,
+      "residual": 10.0,
+      "nueva": 5.0,
+      "ocupacion": 0.5
+    }
+  ],
+  "estado": "factible"
+}

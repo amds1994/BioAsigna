@@ -328,6 +328,9 @@ def construir_resultado(inst, algoritmo, X, params, historial, evaluaciones, t0,
         res.update(estado="infactible_demostrada", razones=razones,
                    cargas=_cargas(inst, [0.0] * inst.m))
         return res
+    if X is None:
+        res.update(estado="sin_solucion_encontrada", cargas=_cargas(inst, [0.0] * inst.m))
+        return res
     clave, J, maxu, sigma, exceso, a = evaluar(inst, X)
     asign = {inst.ids_s[i]: inst.ids_f[X[i]] for i in range(inst.n)}
     res["cargas"] = _cargas(inst, a)

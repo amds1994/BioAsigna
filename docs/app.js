@@ -2,10 +2,9 @@
 /* Interfaz del agente bioinspirado. El motor es Python (core/) ejecutado con Pyodide. */
 
 const PYODIDE_VERSION = 'v0.26.4';
-const PYODIDE_URL = 'https://cdn.jsdelivr.net/pyodide/' + PYODIDE_VERSION + '/full/pyodide.js';
-const CORE_FILES = ['__init__.py', 'model.py', 'constructivo.py', 'genetic_algorithm.py',
-  'baselines.py', 'escenarios.py', 'api.py'];
-const ASSET_V = '1.0.0';
+const CDN = 'https://cdn.jsdelivr.net/pyodide/' + PYODIDE_VERSION + '/full/';
+const ASSET_V = '4.0.1';
+const CLAVE = 'bioasigna.memoria.v1';
 const PARAMS_BASE = { semilla: 42, poblacion: 50, generaciones: 100, p_cruce: 0.8,
   p_mutacion: 0.05, torneo: 3, elitismo: 2 };
 const ETIQUETA_ESTADO = { factible: 'Factible', sin_solucion_encontrada: 'Sin solución encontrada',
@@ -23,34 +22,53 @@ const estado = { escenarios: [], esc: null, base: null, actual: null, cambios: [
 
 /* ---------- Motor Python ---------- */
 
-function cargarScript(url, ms) {
-  return new Promise((ok, mal) => {
-    const s = document.createElement('script');
-    s.src = url;
-    const t = setTimeout(() => mal(new Error('se agotó el tiempo de espera')), ms);
-    s.onload = () => { clearTimeout(t); ok(); };
-    s.onerror = () => { clearTimeout(t); mal(new Error('no se pudo descargar Pyodide')); };
-    document.head.appendChild(s);
-  });
-}
-
 async function iniciarMotor() {
   const t0 = performance.now();
-  await cargarScript(PYODIDE_URL, 60000);
-  const py = await loadPyodide();
-  py.runPython("import sys\nsys.path.insert(0, '/home/pyodide')");
-  try { py.FS.mkdirTree('/home/pyodide/core'); } catch (e) { /* ya existe */ }
-  for (const f of CORE_FILES) {
-    const r = await fetch('core/' + f + '?v=' + ASSET_V);
-    if (!r.ok) throw new Error('no se pudo leer core/' + f);
-    py.FS.writeFile('/home/pyodide/core/' + f, await r.text());
-  }
-  estado.api = py.pyimport('core.api');
+  const r = await fetch('modulos.json?v=' + ASSET_V);
+  if (!r.ok) throw new Error('Falta el manifiesto de módulos');
+  const archivos = await r.json();
+  estado.api = new Worker('motor.js?v=' + ASSET_V);
+  await llamar('iniciar', {version: ASSET_V, archivos, cdn: CDN});
   return (performance.now() - t0) / 1000;
 }
 
+// Las solicitudes se serializan bloqueando los controles mientras trabaja el motor.
 function llamar(nombre, ...args) {
-  return JSON.parse(estado.api[nombre](...args));
+  return new Promise((resolve, reject) => {
+    const worker = estado.api;
+    const fallo = mensaje => {
+      clearTimeout(timer);
+      worker.terminate();
+      estado.api = null;
+      estado.textoMotor = 'Recarga para reiniciar el motor.';
+      reject(new Error(mensaje));
+    };
+    const timer = setTimeout(() => fallo('Se agotó la espera del motor'), 90000);
+    worker.onmessage = ({data}) => {
+      clearTimeout(timer);
+      if (data.fallo) reject(new Error(data.fallo));
+      else resolve(data.valor);
+    };
+    worker.onerror = e => fallo(e.message);
+    worker.postMessage({nombre, args});
+  });
+}
+
+function almacenamiento(operacion, datos) {
+  const aviso = $('avisoMemoria');
+  try {
+    if (operacion === 'leer') return localStorage.getItem(CLAVE);
+    if (operacion === 'borrar') {
+      localStorage.removeItem(CLAVE);
+      aviso.textContent = 'Historial local borrado.';
+    } else {
+      localStorage.setItem(CLAVE, JSON.stringify(datos));
+      aviso.textContent = datos.length + ' experiencias guardadas en este navegador.';
+    }
+  } catch {
+    aviso.textContent = 'Almacenamiento no disponible o sin espacio. Puedes seguir calculando.';
+    return null;
+  }
 }
 
 /* ---------- Arranque ---------- */
@@ -74,7 +92,6 @@ async function init() {
     estado.textoMotor = 'Motor Python listo (' + seg.toFixed(1) + ' s de carga).';
     $('estadoMotor').textContent = estado.textoMotor;
     ocupar(false);
-    await ejecutar();
   } catch (e) {
     $('estadoMotor').textContent = 'No se pudo iniciar el motor Python: ' + e.message +
       '. Revisa tu conexión (Pyodide se descarga de un CDN) y recarga la página.';
@@ -82,12 +99,22 @@ async function init() {
 }
 
 function enlazar() {
-  $('escenario').addEventListener('change', async e => {
-    seleccionarEscenario(e.target.value);
-    await ejecutar();
-  });
+  $('escenario').addEventListener('change', e => seleccionarEscenario(e.target.value));
+  $('limpiar').addEventListener('click', () => almacenamiento('borrar'));
+  const invalidar = () => {
+    estado.resultado = null;
+    estado.previo = null;
+    $('resultados').hidden = true;
+    const original = ['original', 'historico'].includes($('modo').value);
+    $('presupuesto').disabled = $('modo').value === 'historico';
+    $('memoria').disabled = $('meta').disabled = original;
+  };
+  document.querySelectorAll('.control input, #modo, .params input').forEach(el =>
+    el.addEventListener('input', invalidar));
+  invalidar();
   $('btnEjecutar').addEventListener('click', ejecutar);
   $('btnRestablecer').addEventListener('click', () => {
+    invalidar(); $('presupuesto').value = 4850;
     $('p_semilla').value = PARAMS_BASE.semilla; $('p_poblacion').value = PARAMS_BASE.poblacion;
     $('p_generaciones').value = PARAMS_BASE.generaciones; $('p_cruce').value = PARAMS_BASE.p_cruce;
     $('p_mutacion').value = PARAMS_BASE.p_mutacion; $('p_torneo').value = PARAMS_BASE.torneo;
@@ -113,8 +140,11 @@ function enlazar() {
 }
 
 function ocupar(si) {
-  ['escenario', 'btnEjecutar', 'btnRestablecer', 'tipoCambio', 'btnCambio', 'btnCambiosEscenario', 'btnDeshacer']
-    .forEach(id => { $(id).disabled = si; });
+  document.querySelectorAll('main button, main input, main select').forEach(el => {
+    el.disabled = si || !estado.api;
+  });
+  if ($('modo').value === 'historico') $('presupuesto').disabled = true;
+  if (['original','historico'].includes($('modo').value)) $('memoria').disabled = $('meta').disabled = true;
   if (si) $('estadoMotor').textContent = estado.api ? 'Optimizando…' : $('estadoMotor').textContent;
   else if (estado.textoMotor) $('estadoMotor').textContent = estado.textoMotor;
 }
@@ -197,11 +227,19 @@ async function aplicarCambios(lista, textos) {
   if (!estado.resultado) return;
   const antes = { ag: estado.resultado.ag, instancia: clon(estado.actual) };
   let inst = clon(estado.actual);
-  for (const c of lista) {
-    const r = llamar('cambiar', JSON.stringify(inst), JSON.stringify(c));
-    if (r.error) { mostrarErrores(r.error); return; }
-    inst = r.instancia;
+  estado.ocupado = true; ocupar(true);
+  try {
+    for (const c of lista) {
+      const r = await llamar('cambiar', JSON.stringify(inst), JSON.stringify(c));
+      if (r.error) { mostrarErrores(r.error); return; }
+      inst = r.instancia;
+    }
+  } catch (e) {
+    mostrarErrores([e.message]); return;
+  } finally {
+    estado.ocupado = false; ocupar(false);
   }
+  estado.resultado = null; $('resultados').hidden = true;
   estado.actual = inst; estado.cambios.push(...textos); estado.previo = antes;
   renderDatos(); renderCambios(); poblarSelectsCambio();
   await ejecutar();
@@ -214,9 +252,20 @@ async function ejecutar() {
   estado.ocupado = true; ocupar(true); ocultarErrores();
   await pausa();
   try {
-    const sal = llamar('ejecutar', JSON.stringify({ instancia: estado.actual, parametros: leerParametros(), extras: false }));
+    const modo = $('modo').value;
+    const usar = !['original','historico'].includes(modo) && $('memoria').checked;
+    const entrada = {instancia: estado.actual, parametros: leerParametros(), modo,
+      presupuesto: Number($('presupuesto').value), anterior: estado.previo?.instancia,
+      usar_memoria: usar, metacognicion: $('meta').checked,
+      memoria: usar ? almacenamiento('leer') : null};
+    if (modo === 'historico') delete entrada.modo;
+    const sal = await llamar('ejecutar', JSON.stringify(entrada));
     if (sal.error) mostrarErrores(sal.error);
-    else { estado.resultado = sal; render(); }
+    else {
+      if (usar && sal.ag.estado === 'factible') almacenamiento('guardar', sal.ag.memoria);
+      estado.resultado = sal;
+      render();
+    }
   } catch (e) {
     mostrarErrores(['Error del motor: ' + e.message]);
   } finally {
@@ -243,7 +292,7 @@ function tabla(el, cabeceras, filas, numericas) {
 function renderDatos() {
   const inst = estado.actual;
   tabla($('tablaFuncionarios'), ['ID', 'Competencias', 'Capacidad (h)', 'Pendiente (h)', 'Residual (h)'],
-    inst.funcionarios.map(f => ({ celdas: [esc(f.id), esc(f.competencias.join(', ')), fmt(f.capacidad, 1),
+    inst.funcionarios.map(f => ({ celdas: [esc(f.id), esc(f.competencias.join(', ') || 'Sin competencias'), fmt(f.capacidad, 1),
       fmt(f.pendiente, 1), fmt(Math.max(0, f.capacidad - f.pendiente), 1)] })), [2, 3, 4]);
   tabla($('tablaSolicitudes'), ['ID', 'Temática', 'Esfuerzo (h)', 'Prioridad'],
     inst.solicitudes.map(s => ({ celdas: [esc(s.id), esc(s.tematica), fmt(s.esfuerzo, 1), esc(s.prioridad || 'Media')] })), [2]);
@@ -252,6 +301,16 @@ function renderDatos() {
 function render() {
   const { ag, voraz } = estado.resultado;
   $('resultados').hidden = false;
+  $('t-res').textContent = '3. ' + (ag.traza ? 'Cognitivo' : 'AG original') +
+    ' · ' + estado.esc.nombre + ' · semilla ' + ag.semilla;
+  $('parametrosUsados').textContent = 'Población ' + $('p_poblacion').value + ' · ' +
+    $('p_generaciones').value + ' generaciones por intento · mutación configurada ' + $('p_mutacion').value +
+    (ag.acierto ? ' · se usó la tasa recuperada del historial' : '');
+  $('seguimiento').hidden = !ag.traza;
+  if (ag.traza) tabla($('traza'), ['Regla', 'Condición', 'Acción'],
+    ag.traza.map(t => ({celdas: [esc(t.regla), esc(t.condicion), esc(t.accion)]})));
+  tabla($('colas'), ['Responsable', 'Solicitudes en orden de prioridad'],
+    Object.entries(ag.colas || {}).map(([f, ids]) => ({celdas: [esc(f), esc(ids.join(', '))]})));
   renderEstado(ag);
   renderKpis(ag);
   renderComparacion(ag, voraz);
@@ -284,7 +343,9 @@ function renderKpis(ag) {
     h += kpi(fmt(ag.J), 'J final (menor es mejor)') + kpi(fmt(ag.max_u), 'Ocupación máxima (max u)') +
       kpi(fmt(ag.sigma_u), 'Desviación σ de la ocupación');
   }
-  h += kpi(ag.evaluaciones, 'Evaluaciones') + kpi(ag.reparaciones, 'Movimientos de reparación') +
+  if (ag.intentos) h += kpi(Math.max(0, ag.intentos.length - 1), 'Reintentos');
+  h += ($('modo').value === 'historico' ? kpi(ag.evaluaciones, 'Evaluaciones sin tope') :
+    kpi(ag.evaluaciones + ' / ' + Number($('presupuesto').value), 'Evaluaciones / tope')) + kpi(ag.reparaciones, 'Movimientos de reparación') +
     kpi((ag.tiempo_s * 1000).toFixed(0) + ' ms', 'Tiempo de cómputo') + kpi(ag.semilla, 'Semilla');
   if (ag.sobrecarga_previa > 0) h += kpi(fmt(ag.sobrecarga_previa, 1) + ' h', 'Sobrecarga previa (aparte)');
   $('kpis').innerHTML = h;
@@ -297,25 +358,19 @@ function filaAlg(nombre, r) {
 }
 
 function renderComparacion(ag, voraz) {
-  const filas = [filaAlg('Algoritmo genético', ag), filaAlg('Voraz (referencia)', voraz)];
-  const a = ag.estado === 'factible', v = voraz.estado === 'factible';
-  if (a && v) {
-    if (ag.J < voraz.J - 1e-9) filas[0].clase = 'mejor';
-    else if (voraz.J < ag.J - 1e-9) filas[1].clase = 'mejor';
-  }
-  tabla($('tablaComparacion'), ['Algoritmo', 'Estado', 'J', 'max u', 'σ', 'Evaluaciones', 'Tiempo (ms)'], filas, [2, 3, 4, 5, 6]);
-  let t = '';
-  if (a && v) {
-    const d = ag.J - voraz.J;
-    if (Math.abs(d) <= 1e-9) t = 'El algoritmo genético iguala a la voraz en esta ejecución (ΔJ = 0).';
-    else if (d < 0) t = 'El algoritmo genético obtuvo un J menor que la voraz (ΔJ = ' + d.toFixed(4) + ').';
-    else t = 'En esta ejecución la voraz obtuvo un J menor que el algoritmo genético (ΔJ = +' + d.toFixed(4) +
-      '). El AG no siempre gana; prueba otra semilla o más generaciones.';
-    t += ' Una sola ejecución no basta para concluir: el informe usa 30 semillas.';
-  } else if (!a) {
-    t = 'Sin comparación de calidad: el algoritmo genético no entregó un reparto válido.';
-  }
-  $('textoComparacion').textContent = t;
+  const {original, local, tamano} = estado.resultado;
+  const filas = [filaAlg(ag.traza ? 'Cognitivo' : 'AG original', ag)];
+  if (original) filas.push(filaAlg('AG original', original), filaAlg('AG según tamaño', tamano),
+                           filaAlg('Búsqueda local', local));
+  filas.push(filaAlg('Voraz', voraz));
+  tabla($('tablaComparacion'), ['Estrategia', 'Estado', 'J', 'max u', 'σ', 'Evaluaciones', 'Tiempo (ms)'], filas, [2, 3, 4, 5, 6]);
+  const ref = original || voraz;
+  $('textoComparacion').textContent = ag.J == null || ref.J == null ?
+    'Sin par válido para comparar J.' :
+    'Diferencia de J frente a ' + (original ? 'AG original' : 'voraz') + ' = ' +
+    fmt(ag.J - ref.J, 6) + '. Un valor negativo favorece la primera fila. ' +
+    ($('modo').value === 'historico' ? 'AG sin límite de evaluaciones.' :
+      'Tope común de ' + Number($('presupuesto').value) + ' evaluaciones. El voraz es determinista.');
 }
 
 function renderAntesDespues(ag) {
@@ -333,7 +388,8 @@ function renderAntesDespues(ag) {
   ], [1, 2]);
   const t = $('textoReasignadas');
   if (a.asignacion && d.asignacion) {
-    const r = llamar('comparar_repartos', JSON.stringify(a.asignacion), JSON.stringify(d.asignacion)).reasignadas;
+    const r = Object.keys(a.asignacion).filter(id => id in d.asignacion &&
+      a.asignacion[id] !== d.asignacion[id]).sort();
     const lista = r.length > 20 ? r.slice(0, 20).join(', ') + '…' : r.join(', ');
     t.textContent = r.length + ' de las ' + Object.keys(a.asignacion).length +
       ' solicitudes que ya existían cambiaron de responsable' + (r.length ? ': ' + lista + '.' : '.') +
@@ -412,7 +468,8 @@ function renderGraficos(ag, voraz) {
   const techo = Math.ceil((pico + 12) / 25) * 25;
   $('graficoOcupacion').innerHTML = conjuntos.map(([titulo, cs]) =>
     '<figure><figcaption>' + esc(titulo) + '</figcaption>' + svgOcupacion(cs, techo) + '</figure>').join('');
-  $('graficoConvergencia').innerHTML = '<figure><figcaption>Mejor J por generación (menor es mejor)</figcaption>' +
+  $('graficoConvergencia').innerHTML = '<figure><figcaption>Mejor J por generación' +
+    (ag.ganador != null ? ' · intento conservado ' + (ag.ganador + 1) : '') + '</figcaption>' +
     svgConvergencia(ag.historial || [], voraz.estado === 'factible' ? voraz.J : null) + '</figure>';
 }
 
@@ -442,7 +499,8 @@ function renderAsignacion(ag) {
 function exportar() {
   if (!estado.resultado) return;
   const datos = { escenario: estado.esc.id, cambios: estado.cambios, parametros: leerParametros(),
-    instancia: estado.actual, resultado_ag: estado.resultado.ag, resultado_voraz: estado.resultado.voraz };
+    instancia: estado.actual, modo: $('modo').value, presupuesto: $('modo').value === 'historico' ? null : Number($('presupuesto').value),
+    comparacion: estado.resultado, resultado_ag: estado.resultado.ag, resultado_voraz: estado.resultado.voraz };
   const blob = new Blob([JSON.stringify(datos, null, 1)], { type: 'application/json' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);

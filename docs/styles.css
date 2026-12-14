@@ -84,3 +84,21 @@ svg text { font-family: inherit; font-size: 11px; fill: var(--texto); }
   .cabecera h1 { font-size: 1.3rem; }
   .fila.params .campo { width: calc(50% - 6px); min-width: 0; }
 }
+
+
+.cabecera { background: #103958; border-bottom: 4px solid #17968b; }
+.control { align-items: center; padding: 12px; border-radius: 8px; background: #edf5fa; }
+.control label { font-size: .9rem; }
+.control input[type=checkbox] { accent-color: #176e69; }
+#seguimiento { border-left: 4px solid #17968b; padding: 0 12px; }
+#traza td, #colas td { white-space: normal; overflow-wrap: anywhere; }
+#traza td:first-child { font-weight: 600; color: #155d59; }
+#traza td:nth-child(2) { max-width: 340px; }
+#traza tr:nth-last-child(2) { background: #eef8f6; }
+#avisoMemoria, .nota { color: #48586a; }
+select { max-width: 100%; }
+@media (max-width: 600px) {
+  .campo.ancho { min-width: 0; }
+  .campo.ancho select { width: 100%; }
+  .fila.params .campo { min-width: 0; width: calc(50% - 6px); }
+}

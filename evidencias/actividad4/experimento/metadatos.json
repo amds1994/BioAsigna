@@ -1,0 +1,33 @@
+{
+  "sha": "640ceb70b69eb9545a6a92dd0a580cec60f88fce",
+  "fecha": "2026-12-12T20:43:54.742742-05:00",
+  "python": "3.13.7",
+  "plataforma": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 58 Stepping 9, GenuineIntel",
+  "logicos": 4,
+  "procesos": 3,
+  "segundos": 326.775001800037,
+  "semillas": 30,
+  "presupuesto": 4850,
+  "parametros": {
+    "poblacion": 50,
+    "generaciones": 100,
+    "p_cruce": 0.8,
+    "p_mutacion": 0.05,
+    "torneo": 3,
+    "elitismo": 2,
+    "semilla": 42
+  },
+  "calibracion": [
+    101,
+    102,
+    103
+  ],
+  "opciones": [
+    0.01,
+    0.02,
+    0.05
+  ],
+  "historial_E08": "{",
+  "exacto_EX": 0.3
+}

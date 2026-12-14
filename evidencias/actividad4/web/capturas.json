@@ -1,0 +1,192 @@
+[
+  {
+    "archivo": "02_interfaz.png",
+    "fecha": "2026-12-13T01:47:16.460Z",
+    "origen": "HTTP local · Chrome · Pyodide",
+    "evidencia": "Selector al iniciar",
+    "escenario": "base_6x3",
+    "modo": "original",
+    "parametros": {
+      "semilla": 42,
+      "poblacion": 50,
+      "generaciones": 100,
+      "p_cruce": 0.8,
+      "p_mutacion": 0.05,
+      "torneo": 3,
+      "elitismo": 2
+    },
+    "presupuesto": 4850,
+    "cambios": []
+  },
+  {
+    "archivo": "03_escenario.png",
+    "fecha": "2026-12-13T01:47:16.896Z",
+    "origen": "HTTP local · Chrome · Pyodide",
+    "evidencia": "Capacidades y solicitudes antes de ejecutar",
+    "escenario": "heterogeneidad_30x6",
+    "modo": "original",
+    "parametros": {
+      "semilla": 1,
+      "poblacion": 50,
+      "generaciones": 100,
+      "p_cruce": 0.8,
+      "p_mutacion": 0.05,
+      "torneo": 3,
+      "elitismo": 2
+    },
+    "presupuesto": 4850,
+    "cambios": []
+  },
+  {
+    "archivo": "04_original.png",
+    "fecha": "2026-12-13T01:47:19.101Z",
+    "origen": "HTTP local · Chrome · Pyodide",
+    "evidencia": "AG original acotado",
+    "escenario": "heterogeneidad_30x6",
+    "modo": "original",
+    "parametros": {
+      "semilla": 1,
+      "poblacion": 50,
+      "generaciones": 100,
+      "p_cruce": 0.8,
+      "p_mutacion": 0.05,
+      "torneo": 3,
+      "elitismo": 2
+    },
+    "presupuesto": 4850,
+    "cambios": [],
+    "estado": "factible"
+  },
+  {
+    "archivo": "05_cognitivo.png",
+    "fecha": "2026-12-13T01:47:21.255Z",
+    "origen": "HTTP local · Chrome · Pyodide",
+    "evidencia": "Cognitivo con historial vacío",
+    "escenario": "heterogeneidad_30x6",
+    "modo": "cognitivo",
+    "parametros": {
+      "semilla": 1,
+      "poblacion": 50,
+      "generaciones": 100,
+      "p_cruce": 0.8,
+      "p_mutacion": 0.05,
+      "torneo": 3,
+      "elitismo": 2
+    },
+    "presupuesto": 4850,
+    "cambios": [],
+    "estado": "factible",
+    "acierto": false
+  },
+  {
+    "archivo": "06_metacognicion.png",
+    "fecha": "2026-12-13T01:47:21.464Z",
+    "origen": "HTTP local · Chrome · Pyodide",
+    "evidencia": "Ajuste real y resultado de los dos intentos",
+    "escenario": "heterogeneidad_30x6",
+    "modo": "cognitivo",
+    "parametros": {
+      "semilla": 1,
+      "poblacion": 50,
+      "generaciones": 100,
+      "p_cruce": 0.8,
+      "p_mutacion": 0.05,
+      "torneo": 3,
+      "elitismo": 2
+    },
+    "presupuesto": 4850,
+    "cambios": [],
+    "estado": "factible",
+    "acierto": false
+  },
+  {
+    "archivo": "07_memoria.png",
+    "fecha": "2026-12-13T01:47:29.840Z",
+    "origen": "HTTP local · Chrome · Pyodide",
+    "evidencia": "Tras recargar, la tasa recuperada sustituye 0,17",
+    "escenario": "heterogeneidad_30x6",
+    "modo": "cognitivo",
+    "parametros": {
+      "semilla": 42,
+      "poblacion": 50,
+      "generaciones": 100,
+      "p_cruce": 0.8,
+      "p_mutacion": 0.17,
+      "torneo": 3,
+      "elitismo": 2
+    },
+    "presupuesto": 4850,
+    "cambios": [],
+    "estado": "factible",
+    "acierto": true
+  },
+  {
+    "archivo": "08_adaptacion.png",
+    "fecha": "2026-12-13T01:47:32.880Z",
+    "origen": "HTTP local · Chrome · Pyodide",
+    "evidencia": "Reasignaciones tras los cambios del escenario",
+    "escenario": "cambio_entorno",
+    "modo": "cognitivo",
+    "parametros": {
+      "semilla": 42,
+      "poblacion": 50,
+      "generaciones": 100,
+      "p_cruce": 0.8,
+      "p_mutacion": 0.05,
+      "torneo": 3,
+      "elitismo": 2
+    },
+    "presupuesto": 4850,
+    "cambios": [
+      "F2 ausente (capacidad 0)",
+      "F4 con 70 % de su capacidad",
+      "Nueva solicitud S021 (T2, 3 h)",
+      "Nueva solicitud S022 (T3, 2.5 h)",
+      "Nueva solicitud S023 (T1, 4 h)"
+    ],
+    "estado": "factible",
+    "acierto": false
+  },
+  {
+    "archivo": "09_infactibilidad.png",
+    "fecha": "2026-12-13T01:47:33.497Z",
+    "origen": "HTTP local · Chrome · Pyodide",
+    "evidencia": "Diagnóstico previo a la búsqueda",
+    "escenario": "saturacion",
+    "modo": "cognitivo",
+    "parametros": {
+      "semilla": 42,
+      "poblacion": 50,
+      "generaciones": 100,
+      "p_cruce": 0.8,
+      "p_mutacion": 0.05,
+      "torneo": 3,
+      "elitismo": 2
+    },
+    "presupuesto": 4850,
+    "cambios": [],
+    "estado": "infactible_demostrada",
+    "acierto": false
+  },
+  {
+    "archivo": "10_comparacion.png",
+    "fecha": "2026-12-13T01:47:37.623Z",
+    "origen": "HTTP local · Chrome · Pyodide",
+    "evidencia": "Cinco métodos en la misma entrada",
+    "escenario": "carga_moderada_20x5",
+    "modo": "comparar",
+    "parametros": {
+      "semilla": 42,
+      "poblacion": 50,
+      "generaciones": 100,
+      "p_cruce": 0.8,
+      "p_mutacion": 0.05,
+      "torneo": 3,
+      "elitismo": 2
+    },
+    "presupuesto": 4850,
+    "cambios": [],
+    "estado": "factible",
+    "acierto": false
+  }
+]

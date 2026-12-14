@@ -1,0 +1,606 @@
+% !TeX program = pdflatex
+% Overleaf: seleccione este archivo como documento principal y use pdfLaTeX.
+% Complete solo el contenido de estas dos llaves. Si quedan vacías, se muestra una línea.
+\newcommand{\docente}{}
+\newcommand{\fechaEntrega}{}
+
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{lmodern,amsmath,graphicx,booktabs,array,ragged2e,xcolor,tikz}
+\usepackage[letterpaper,left=25mm,right=25mm,top=25mm,bottom=24mm,headheight=23pt,headsep=10mm,footskip=12mm]{geometry}
+\usepackage{microtype,titlesec,fancyhdr,caption}
+\usepackage[unicode,bookmarksnumbered]{hyperref}
+\definecolor{tinta}{HTML}{142F47}
+\definecolor{verde}{HTML}{006E68}
+\definecolor{gris}{HTML}{415667}
+\definecolor{linea}{HTML}{ABC0C8}
+\definecolor{hielo}{HTML}{EDF5F5}
+\hypersetup{colorlinks=true,linkcolor=tinta,urlcolor=verde,citecolor=verde,
+pdftitle={BioAsigna Cognitive. Asignación de solicitudes con una arquitectura cognitiva bioinspirada},
+pdfauthor={Andrés Mauricio Domínguez Sánchez},pdfsubject={Computación Bioinspirada. Actividad 4},pdfdisplaydoctitle=true}
+\graphicspath{{figuras/}}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\linespread{1.16}
+\setlength{\emergencystretch}{1.4em}
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{2}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\bfseries\color{tinta}BioAsigna Cognitive}
+\fancyhead[R]{\sffamily\small\color{gris}Computación Bioinspirada\enspace / \enspace Actividad 4}
+\fancyfoot[L]{\sffamily\footnotesize\color{gris}UNIMINUTO\enspace\textperiodcentered\enspace Semana 8}
+\fancyfoot[R]{\sffamily\bfseries\color{verde}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{linea}\leaders\hrule height 0.5pt\hfill}}
+\titleformat{\section}{\color{tinta}\bfseries\LARGE}{\textcolor{verde}{\sffamily\thesection}}{0.65em}{}
+\titleformat{\subsection}{\sffamily\bfseries\Large\color{tinta}}{\textcolor{verde}{\thesubsection}}{0.6em}{}
+\titleformat{\subsubsection}{\sffamily\bfseries\large\color{verde}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{9pt}
+\titlespacing*{\subsection}{0pt}{9pt}{4pt}
+\titlespacing*{\subsubsection}{0pt}{7pt}{2pt}
+\addto\captionsspanish{\renewcommand{\contentsname}{Índice}\renewcommand{\tablename}{Tabla}}
+\captionsetup{hypcap=false,font={small,sf},labelfont={bf,color=verde},labelsep=period,justification=raggedright,singlelinecheck=false,skip=4pt}
+\newcommand{\pie}[1]{\par\begingroup\captionsetup{type=figure}\caption{#1}\endgroup}
+\newcommand{\figura}[2]{\par\noindent\includegraphics[width=\linewidth]{#1}\pie{#2}}
+\newcommand{\recorte}[3]{\par\noindent\includegraphics[width=\linewidth,trim={#2},clip]{#1}\pie{#3}}
+\newcommand{\cabtabla}[1]{\par\begingroup\captionof{table}{\textit{#1}}\endgroup\par\nobreak\vspace{2pt}}
+\newcommand{\tit}[1]{\textcolor{tinta}{\sffamily\bfseries #1}}
+\newcommand{\nota}[1]{\par\vspace{4pt}{\footnotesize\color{gris}\textit{Nota.} #1\par}}
+\newcommand{\marca}[1]{\par{\sffamily\bfseries\small\color{verde}#1\par}}
+\newcommand{\salto}{\clearpage}
+\newcommand{\ruta}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\campo}[1]{\ifx#1\campoVacio{\color{linea}\rule{79mm}{0.5pt}}\else #1\fi}
+\newcommand{\campoVacio}{}
+\newcolumntype{P}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newenvironment{datos}{\par\begingroup\sffamily\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.21}\noindent\ignorespaces}{\par\endgroup}
+\newcommand{\tituloCorto}[1]{\par\smallskip\tit{#1}\enspace}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{https://doi.org/#1}}}
+\newcommand{\entrada}[1]{\par\hangindent=1.27cm\hangafter=1 #1\par}
+\pdfimageresolution=72
+\raggedbottom
+
+\begin{document}
+\thispagestyle{empty}
+\pdfbookmark[0]{Portada}{portada}
+{\sffamily\color{tinta}\large\bfseries Corporación Universitaria Minuto de Dios\hfill UNIMINUTO\par}
+\vspace{3pt}{\color{verde}\hrule height 1.3pt}
+\vspace{6pt}
+{\sffamily\color{gris}Computación Bioinspirada \enspace / \enspace NRC 69891\hfill Actividad 4 \enspace / \enspace Semana 8\par}
+\vspace{29mm}
+\marca{PROYECTO}
+{\fontsize{33}{39}\selectfont\bfseries\color{tinta}BioAsigna Cognitive\par}
+\vspace{2mm}
+{\fontsize{19}{25}\selectfont\color{tinta}Asignación de solicitudes mediante una\\arquitectura cognitiva bioinspirada\par}
+\vspace{16mm}
+{\sffamily\color{verde}\small\bfseries ESTUDIANTE\par}
+{\Large Andrés Mauricio Domínguez Sánchez\par}
+\vspace{14mm}
+\begin{tabular}{@{}p{35mm}p{122mm}@{}}
+\tit{Docente} & \campo{\docente} \\[9mm]
+\tit{Fecha de entrega} & \campo{\fechaEntrega}
+\end{tabular}
+\vfill
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\j/\k in {0/0.2/0.5,1/1.5/1.8,2/2.9/3.2}{
+\draw[linea,line width=0.55pt] (0,\j) -- (4.8,\k) -- (10.8,1.8) -- (16.35,\j);
+\draw[linea,line width=0.55pt] (0,\k) -- (4.8,1.8) -- (10.8,\k) -- (16.35,\k);
+\fill[verde] (0,\j) circle(2.2pt) (0,\k) circle(2.2pt) (10.8,\k) circle(2.7pt);
+\fill[tinta] (4.8,\k) circle(2.7pt) (16.35,\j) circle(2.2pt) (16.35,\k) circle(2.2pt);
+}
+\end{tikzpicture}
+\salto
+\pdfbookmark[0]{Índice}{indice}
+{\setlength{\parskip}{1.5pt}\renewcommand{\baselinestretch}{1.02}\normalsize\tableofcontents}
+\vfill
+{\color{linea}\hrule}
+\smallskip
+{\small\color{gris}El anexo A identifica las versiones del programa y los archivos de evidencia. Los anexos B y C reúnen capturas de la aplicación y gráficas complementarias.\par}
+
+\salto
+\section{Introducción}
+Una entidad recibe solicitudes que difieren en tema, duración y prioridad. Si dos funcionarios reciben cinco casos cada uno, el reparto puede parecer equilibrado aunque uno tenga el doble de horas pendientes. Una ausencia añade otro problema. Al trasladar casos para recuperar el equilibrio, la entidad puede interrumpir trabajos que ya tenían un responsable disponible.
+
+BioAsigna propone repartos completos de solicitudes sintéticas. La versión estudiada integra un algoritmo genético (AG) con funciones inspiradas en la atención, la memoria de trabajo y el control metacognitivo humanos. Una persona revisa la recomendación y conserva la decisión final.
+
+\subsubsection*{Objetivo general}
+Integrar e implementar una arquitectura cognitiva bioinspirada que recomiende asignaciones válidas y permita evaluar su respuesta ante cambios de demanda, disponibilidad y prioridad.
+
+\subsubsection*{Objetivos específicos}
+\textbf{1.} Analizar qué funciones del procesamiento humano de información sirven para seleccionar restricciones, mantener el estado de la tarea y revisar decisiones.
+
+\textbf{2.} Diseñar un ciclo que vincule estas funciones con el modelo de cargas, la búsqueda genética y la validación de cada reparto.
+
+\textbf{3.} Medir la calidad, la estabilidad, el costo y las reasignaciones frente a controles que permitan distinguir el efecto de cada mecanismo.
+
+\subsubsection*{Preguntas orientadoras}
+\tit{¿Cuál es el principal objetivo de emular el pensamiento humano en un sistema computacional?}
+
+El objetivo es aprovechar capacidades humanas de selección, integración y revisión de información para resolver una tarea concreta. En este proyecto, el sistema debe reconocer qué cambió, conservar una solución útil y decidir si vale la pena invertir el presupuesto restante en otra búsqueda. La utilidad se evalúa por las consecuencias de esas decisiones.
+
+\tit{¿Cuáles son las principales características que se logra destacar en los sistemas que emulan el pensamiento humano?}
+
+Destacan la percepción de cambios, la atención selectiva, la memoria de trabajo, la recuperación de experiencias, la representación de conocimiento mediante reglas y la supervisión del propio desempeño. Su coordinación permite, por ejemplo, excluir a un funcionario ausente, revisar el progreso y explicar por qué se modificó la estrategia.
+
+\salto
+\section{Planeación}
+\subsection{Justificación}
+\tit{Importancia.} El volumen de solicitudes por persona oculta diferencias de esfuerzo, capacidad y carga previa. Una recomendación que haga visibles esas diferencias facilita detectar sobrecargas y explicar el reparto con criterios verificables.
+
+\tit{Implicaciones.} Una solución con menor ocupación máxima puede exigir muchos traslados. Para garantizar la continuidad del servicio, el responsable necesita conocer tanto la carga resultante como el número de expedientes que cambiarían de manos. La prioridad de la cola tampoco garantiza un tiempo de atención.
+
+\tit{Beneficios esperados.} El proyecto permite descartar entradas imposibles antes de gastar recursos, identificar las restricciones que condicionan una decisión y comparar la arquitectura con métodos sencillos. Estas comparaciones ayudan a decidir cuándo se justifica el costo de la supervisión.
+
+\subsection{Cronograma por fases}
+La ejecución fue individual. Andrés Mauricio Domínguez Sánchez, identificado como A. M. Domínguez en la tabla, asumió la responsabilidad de todas las fases. La secuencia muestra dependencias y solapamientos entre actividades.
+
+\cabtabla{Actividades, responsable e hitos verificables}
+\begin{datos}
+\begin{tabular}{@{}P{31mm}P{53mm}P{29mm}P{43mm}@{}}
+\toprule
+\tit{Fase} & \tit{Actividades} & \tit{Responsable} & \tit{Hito registrado}\\\midrule
+1. Análisis & Revisar el reparto, identificar procesos cognitivos y fijar la línea base. & A. M. Domínguez & Aprobación previa. Línea base del 12 de diciembre de 2026.\\
+2. Diseño & Delimitar módulos, flujo, reglas y presupuesto de búsqueda. & A. M. Domínguez & Aprobación anterior a la codificación, sin fecha registrada.\\
+3. Codificación & Instrumentar el AG, implementar el ciclo y conectar la interfaz. & A. M. Domínguez & 12 de diciembre de 2026, con integración web durante las pruebas.\\
+4. Validación & Calibrar, ejecutar los controles, reproducir resultados y contrastar la web. & A. M. Domínguez & 12 de diciembre de 2026. Controles adicionales tras la aprobación inicial.\\
+5. Documentación & Interpretar resultados, contrastar fuentes y preparar la versión académica. & A. M. Domínguez & Informe técnico del 12 de diciembre de 2026. Revisión y entrega posteriores.\\
+\bottomrule
+\end{tabular}
+\end{datos}
+\nota{Las fechas proceden de los registros locales de Colombia. Identifican hitos de trabajo, no la duración de cada fase ni una fecha oficial de entrega.}
+
+\salto
+\section{Desarrollo}
+\subsection{Sistema biológico de referencia}
+El referente es el procesamiento humano de información durante una tarea que exige mantener un objetivo y revisar decisiones. Baddeley (2012) describe la memoria de trabajo como un sistema con varios componentes. Oberauer (2019) distingue la selección de contenidos relevantes de la noción de atención como recurso limitado. Lee y Engle (2026) subrayan el papel del control atencional para mantener objetivos frente a interferencias.
+
+En BioAsigna, la atención se concreta en reconocer quién puede atender cada tema y qué solicitudes requieren prioridad. La memoria de trabajo conserva el saldo disponible y el mejor reparto. Si cambia la situación, el sistema puede revisar su estrategia, una analogía limitada con la flexibilidad cognitiva descrita por Diamond (2013).
+
+La arquitectura Soar de Laird (2012) y el marco común de Laird et al. (2017) ofrecen antecedentes para separar estado, conocimiento y decisión. Stocco et al. (2021) contrastaron una arquitectura común con datos de conectividad humana. El proyecto se limita a estudiar funciones observables en un problema de asignación.
+
+\subsubsection*{Evaluación conceptual}
+\cabtabla{Correspondencia entre funciones humanas y operaciones observables}
+\begin{datos}
+\begin{tabular}{@{}P{30mm}P{61mm}P{66mm}@{}}
+\toprule
+\tit{Función} & \tit{Operación y evidencia} & \tit{Límite de la emulación}\\\midrule
+Percepción & Compara campos por identificador y detecta ausencias, altas y cambios de carga. & La información llega estructurada. No hay reconocimiento sensorial ni interpretación de ambigüedades.\\
+Atención & Selecciona responsables competentes y ordena cada cola por prioridad. & Aplica criterios programados. La atención real de los casos queda fuera del modelo.\\
+Memoria de trabajo & Mantiene intentos, mejor costo y evaluaciones restantes. & Se reinicia por ejecución. El límite de búsqueda es computacional.\\
+Recuperación & Busca perfiles similares y reutiliza una tasa de mutación. & La distancia entre perfiles resume rasgos agregados. No reconstruye episodios personales.\\
+Conocimiento y decisión & Aplica reglas de capacidad y valida el reparto antes de recomendarlo. & Las reglas son explícitas y las competencias se reciben como datos.\\
+Metacognición & Detecta estancamiento, modifica la tasa y puede reiniciar la búsqueda. & Usa señales objetivas de progreso. Carece de conciencia y confianza subjetiva.\\
+\bottomrule
+\end{tabular}
+\end{datos}
+
+\salto
+\subsection{Arquitectura y flujo de información}
+La interfaz recibe el escenario, los parámetros y la semilla. El motor valida los datos, identifica cambios respecto al estado anterior y calcula las restricciones. Si falla una condición necesaria, devuelve el diagnóstico. En otro caso, la configuración seleccionada alimenta la búsqueda.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,
+ caja/.style={draw=linea,rounded corners=2pt,fill=white,text width=4.36cm,minimum height=1.72cm,align=center,inner sep=3pt,font=\sffamily\small,text=tinta},
+ flecha/.style={->,>=stealth,thick,verde},et/.style={font=\sffamily\footnotesize,text=verde,fill=white,inner sep=2pt}]
+\node[caja] (a) at (0,0) {\textbf{Entrada}\\ Solicitudes, funcionarios, parámetros y eventos};
+\node[caja] (b) at (5.65,0) {\textbf{Percepción y atención}\\ Validación, prioridades\\ y competencias};
+\node[caja,fill=hielo] (c) at (11.3,0) {\textbf{Memoria de experiencias}\\ Perfil, presupuesto y tasa recuperada};
+\node[caja] (d) at (11.3,-3.1) {\textbf{Memoria de trabajo}\\ Mejor reparto, intentos\\ y saldo disponible};
+\node[caja] (e) at (5.65,-3.1) {\textbf{Algoritmo genético}\\ Selección, cruce,\\ mutación y reparación};
+\node[caja,fill=hielo] (f) at (0,-3.1) {\textbf{Supervisión}\\ Factibilidad, costo,\\ cota y progreso};
+\node[caja] (g) at (0,-6.1) {\textbf{Validación final}\\ Reparto completo\\ o diagnóstico};
+\node[caja] (h) at (5.65,-6.1) {\textbf{Recomendación}\\ Cargas, colas, trazas\\ y reasignaciones};
+\node[caja] (i) at (11.3,-6.1) {\textbf{Registro}\\ Conservar parámetros de resultados factibles};
+\draw[flecha] (a)--(b);\draw[flecha] (b)--(c);\draw[flecha] (c)--(d);
+\draw[flecha] (d)--(e);\draw[flecha] (e)--(f);
+\draw[flecha] (f.north)--(0,-1.55) --node[et,above]{Reintento con otro parámetro} (5.65,-1.55)--(e.north);
+\draw[flecha] (f)--node[et]{Cierre} (g);
+\draw[flecha] (g)--(h);\draw[flecha] (h)--(i);
+\draw[flecha,dashed] (b.south east)--(8.48,-1.15)--(8.48,-4.65) --node[et,above]{Infactibilidad demostrada} (1.2,-4.65)--(1.2,-5.24);
+\end{tikzpicture}
+\end{center}
+\pie{Ciclo de decisión de BioAsigna. La ruta discontinua evita la búsqueda cuando el diagnóstico es concluyente. Elaboración propia a partir del sistema implementado.}
+
+\subsubsection*{Decisiones de implementación}
+La percepción y la atención comparten un módulo. El ciclo mantiene la memoria de trabajo en variables locales. Los validadores y las reglas de condición y acción representan el conocimiento operativo. No se incorporaron asociaciones extraídas automáticamente de datos.
+
+El diseño permitía cambiar población, generaciones o mutación. La implementación mantiene las dos primeras y modifica la tasa y la semilla al reiniciar. Aunque el AG admite una población inicial, el sistema vuelve a calcular el reparto sin transferir asignaciones anteriores. Esta elección ayuda a explicar la cantidad de traslados observados.
+
+Python permite compartir el motor entre la consola y el navegador. Pyodide ejecuta la misma lógica en un proceso de trabajo web, mientras la interfaz permanece disponible. Un manifiesto generado automáticamente enumera los módulos que se deben cargar. La decisión final sigue en manos de quien gestiona las solicitudes.
+
+
+\salto
+\subsection{Modelo de asignación y función de costo}
+Cada solicitud tiene identificador, temática, esfuerzo y prioridad. Para cada funcionario se registran sus competencias, capacidad y carga pendiente. El cromosoma contiene un índice de funcionario por solicitud. Cada índice se elige entre personas activas con la competencia requerida.
+
+Sea $c_j$ la capacidad del funcionario $j$, $h_j$ su trabajo pendiente y $a_j$ la suma de esfuerzos de las solicitudes nuevas asignadas. La restricción de capacidad y la ocupación se expresan como
+\[
+  r_j=\max(0,c_j-h_j),\qquad a_j\leq r_j,\qquad
+  u_j=\frac{h_j+a_j}{c_j}\quad (c_j>0).
+\]
+La calidad de un reparto factible se mide mediante
+\[
+ J=0{,}6\max_{j\in A}u_j+0{,}4\,\sigma(u),\qquad
+ \sigma(u)=\sqrt{\frac{1}{|A|}\sum_{j\in A}(u_j-\bar u)^2}.
+\]
+El conjunto $A$ incluye a todos los funcionarios con capacidad positiva, incluso si no reciben trabajo nuevo. La media $\bar u$ y la desviación poblacional se calculan sobre ese conjunto. Una menor $J$ favorece el equilibrio y reduce la ocupación máxima. El costo no incluye el número de reasignaciones.
+
+\subsubsection*{Cómo se interpreta la salida}
+\tit{Reparto factible.} Cada solicitud tiene exactamente un responsable autorizado y se cumple la capacidad residual. La prioridad ordena la cola de cada persona. A igual prioridad, se usa el identificador de la solicitud.
+
+\tit{Infactibilidad demostrada.} La ausencia de personas competentes, una solicitud que excede todo cupo compatible o una demanda superior a la capacidad temática o total bastan para descartar el reparto. La búsqueda se omite.
+
+\tit{Sin solución encontrada.} Superar los controles anteriores no garantiza que las solicitudes quepan en los cupos disponibles. Si la búsqueda termina sin un reparto válido, el sistema conserva el diagnóstico de búsqueda fallida. En los dos últimos estados se omiten la asignación propuesta y el valor de $J$.
+
+\subsubsection*{Ejemplo verificable}
+En el caso pequeño se enumeraron 64 combinaciones. En un óptimo, F1 recibe S001 y S002, F2 recibe S003 y S005, y F3 recibe S004 y S006. Cada persona queda con 5 de 10 horas ocupadas. Por tanto, $\max(u)=0{,}5$, $\sigma(u)=0$ y $J=0{,}3$. Este ejemplo permite medir la brecha respecto de una solución certificada.
+
+\salto
+\subsection{Memoria y control de la búsqueda}
+El AG combina candidatos aleatorios y constructivos. Selecciona por torneo de tres, realiza cruce de un punto con probabilidad 0,8 y conserva dos individuos por elitismo. La reparación intenta mover trabajo desde personas excedidas hacia otras con cupo. Toda solución válida precede a las inválidas. Entre repartos válidos gana el menor $J$ y entre intentos inválidos se considera el exceso de capacidad.
+
+\subsubsection*{Recuperación y calibración}
+El perfil reúne cuatro rasgos, el número de solicitudes, los activos, la razón entre esfuerzo y capacidad residual, y la proporción de pares solicitud--activo compatibles. La distancia entre perfiles $x$ e $y$ corresponde a su mayor diferencia normalizada,
+\[
+ d(x,y)=\max_k\frac{|x_k-y_k|}{\max(1,x_k,y_k)}.
+\]
+Se exige igual presupuesto y $d\leq 0{,}20$. Se elige la menor distancia y, en empate, la experiencia más reciente. El historial conserva hasta 40 registros factibles, con perfil agregado, mutación del intento ganador, presupuesto, evaluaciones, estado y costo. Un historial vacío, incompatible o corrupto mantiene la configuración inicial. No se guardan nombres ni repartos en la memoria.
+
+Se calibraron tres instancias independientes de 98, 148 y 102 solicitudes, generadas con semillas 501, 502 y 503. Se probaron tasas 0,01, 0,02 y 0,05 con semillas de búsqueda 101 a 103, para 27 corridas. Se priorizó el número de éxitos, después la menor mediana de $J$ y finalmente la menor tasa. Las tres instancias eligieron 0,01, lo que limitó la diversidad de configuraciones recuperables.
+
+\subsubsection*{Mutación según el tamaño}
+La tasa base por gen es 0,05. Para $n$ solicitudes, el control por tamaño utiliza
+\[
+ p(n)=\min\left(0{,}25,\ \max\left(0{,}005,\frac{1}{\max(1,n)}\right)\right).
+\]
+Con 150 genes mutables, la tasa base produce 7,5 cambios esperados por individuo y $1/150$ produce uno. Los genes con un único responsable posible reducen estas cantidades. El supervisor usa $p(n)$ al reiniciar. Si coincide con la tasa previa, la multiplica por 0,5 para $n\geq20$ o por 1,5 para tamaños menores. El ajuste puede subir o bajar. Los límites indicados en la fórmula se aplican antes de este desempate.
+
+\salto
+\subsection{Supervisión y criterios de parada}
+En las personas, monitorear una decisión y decidir cómo actuar sobre ella son funciones relacionadas. Fleming (2024) examina la distinción entre desempeño y juicio sobre el desempeño. Shekhar y Rahnev (2024) comparan modelos de confianza y Fitousi (2025) analiza la reducción de incertidumbre. Litwin et al. (2025) observaron costos al solicitar valoraciones de confianza en una tarea perceptiva. Por ello conviene medir el efecto de intervenir en lugar de presumir una mejora.
+
+En BioAsigna, el supervisor utiliza el mejor costo o el exceso a seis decimales. El primer intento puede gastar hasta 3.395 de las 4.850 evaluaciones. Quedan al menos 1.455 para un segundo intento. Doce generaciones sin mejora permiten detener antes el primero. Si queda saldo y no se alcanzó la cota, se reinicia con otra población y semilla $s+1$. También se puede reiniciar al alcanzar la reserva aunque haya progreso.
+
+La cota inferior es 0,6 veces la carga total de los activos dividida por su capacidad total. La ocupación máxima no puede ser menor que la media ponderada por capacidad y la dispersión es no negativa. La tolerancia de parada es medio millonésimo sobre $J$ redondeado. La parada numérica por sí sola no certifica optimalidad.
+
+\recorte{06_metacognicion.png}{0 0 0 0}{Supervisión en el escenario de 30 solicitudes y seis funcionarios, semilla 1. La aplicación detectó estancamiento tras 699 evaluaciones y destinó las 4.151 restantes al segundo intento. Captura de la ejecución local.}
+
+El costo pasó de 0,460923 a 0,460340. El original obtuvo 0,460148 con esa semilla. La mejora dentro de la búsqueda coexistió con una desventaja frente al control.
+
+\salto
+\subsection{Diseño experimental}
+Se compararon siete modos bajo el mismo tope de evaluaciones. El AG original acotado usa la tasa 0,05. El AG por tamaño modifica únicamente esa tasa. La búsqueda local acepta cambios que no empeoran el reparto. El voraz decide en una pasada y evalúa un reparto. El cognitivo completo se comparó también con dos variantes en las que se desactivó por separado la memoria o la supervisión.
+
+El tope proviene de 50 candidatos iniciales y 100 generaciones de 48 descendientes, para un máximo de 4.850 evaluaciones. Se cuentan los candidatos y cada reevaluación tras una reparación efectiva. Se excluyen diagnóstico, movimientos sin evaluación y validación de salida. El límite puede interrumpir una generación. El AG histórico sin tope se mantuvo fuera de esta comparación.
+
+\cabtabla{Entradas del experimento principal y variables controladas}
+\begin{datos}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrP{72mm}@{}}
+\toprule
+\tit{Caso}&\tit{Solicitudes}&\tit{Activos}&\tit{Horas}&\tit{Condición}\\\midrule
+E01 &100 &10 &194 / 376&Operación normal de referencia.\\
+E02 &150 &10 &286 / 376&Se agregan 50 solicitudes a E01.\\
+E03 &100 &8 &192 / 298&Dos ausencias y otros cambios de carga y demanda.\\
+E04 &100 &10 &194 / 376&La prioridad alta pasa de 27 a 79 casos.\\
+E05 &250 &8 &481 / 298&Sobrecarga con diagnóstico concluyente.\\
+E06 &105 &10 &216 / 385&Recurrencia con una instancia inédita.\\
+E07 &30 &6 &82,5 / 152&Heterogeneidad y estancamiento.\\
+E08 &20 &5 &61,5 / 150&Historial truncado deliberadamente.\\
+EX &6 &3 &15 / 30&Óptimo conocido por enumeración.\\
+\bottomrule
+\end{tabular*}
+\end{datos}
+\nota{Horas expresa esfuerzo solicitado y capacidad residual, en ese orden. Las entradas son sintéticas. E03 se interpreta como cambio combinado.}
+
+Las semillas 1 a 30 se emparejaron por entrada y modo. E05 se verificó una vez por modo porque el diagnóstico es determinista. El orden de los métodos se barajó por semilla. El historial inicial se mantuvo congelado entre ejecuciones, salvo la prueba de corrupción y las variantes que lo omiten. No se evaluó aprendizaje longitudinal.
+
+La ejecución principal utilizó CPython 3.13.7 en Windows 10, tres procesos y cuatro procesadores lógicos. Duró 326,8 segundos con calibración. Los tiempos incluyen competencia por CPU y se separan de las ejecuciones en Chrome con Pyodide.
+
+
+\salto
+\section{Resultados}
+\subsection{Validez, precisión y estabilidad}
+El experimento principal produjo 1.687 ejecuciones. Las 1.680 correspondientes a las ocho entradas resolubles entregaron repartos completos y válidos. Se comprobaron cobertura, competencias y capacidad con un verificador independiente. En E05 la demanda excedió la capacidad en 183 horas. Los siete modos devolvieron infactibilidad demostrada sin evaluar candidatos ni presentar un costo ficticio.
+
+\cabtabla{Medianas de $J$ por entrada y estrategia}
+\begin{datos}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\tit{Caso}&\tit{Original}&\tit{Cognitivo}&\tit{AG por tamaño}&\tit{Local}&\tit{Voraz}\\\midrule
+E01 &0,344147&0,337841&0,337841&0,337841&0,337841\\
+E02 &0,480256&0,474573&0,474573&0,474573&0,474573\\
+E03 &0,415109&0,408900&0,408900&0,408900&0,409056\\
+E04 &0,344147&0,337841&0,337841&0,337841&0,337841\\
+E05 &---&---&---&---&---\\
+E06 &0,368383&0,353077&0,353077&0,353077&0,353077\\
+E07 &0,460340&0,460340&0,460334&0,461203&0,471164\\
+E08 &0,329391&0,329305&0,329391&0,339945&0,333429\\
+EX &0,300000&0,300000&0,300000&0,392660&0,300000\\
+\bottomrule
+\end{tabular*}
+\end{datos}
+\nota{Cada mediana procede de 30 ejecuciones factibles. Un valor menor de $J$ es preferible dentro de cada fila. El guion indica ausencia de reparto. Las variantes cognitivas se comparan en la tabla siguiente.}
+
+\subsubsection*{Precisión frente al óptimo}
+El cognitivo alcanzó el óptimo de EX en las 30 semillas con brecha cero y una mediana de 51 evaluaciones, frente a 4.850 del AG original acotado. El voraz también alcanzó el óptimo con una sola evaluación. Para las demás entradas se desconoce el óptimo, de modo que se informa calidad de solución y no un porcentaje de precisión.
+
+\subsubsection*{Costo de obtener un reparto}
+En E01 coincidieron las medianas de cuatro métodos. Los tiempos medianos fueron 773,7 ms para el cognitivo, 741,7 ms para el original, 271,2 ms para la búsqueda local y 2,1 ms para el voraz. Una entidad que deba responder con rapidez puede valorar de forma distinta dos soluciones con igual costo. Los gráficos de tiempo, evaluaciones y ocupación se encuentran en el anexo C.
+
+\salto
+\subsection{Variación entre ejecuciones}
+La desviación estándar muestral de $J$ entre semillas mide la estabilidad de un método. Es distinta de la desviación poblacional $\sigma(u)$ que mide la dispersión de cargas dentro de cada reparto. Un método puede generar costos parecidos en todas las semillas y, aun así, distribuir mal las horas.
+
+\figura{calidad.png}{Distribución de $J$ entre pares válidos del AG original acotado y el cognitivo. Las escalas cambian entre paneles. Cada caja resume la variación entre semillas para una misma instancia. Elaboración propia a partir del experimento principal.}
+
+En E03, la desviación estándar de $J$ bajó de 0,005351 en el original a 0,000031 en el cognitivo. En E07 la mediana fue la misma, pero la dispersión pasó de 0,000442 a 0,000190. En EX ambos alcanzaron el mismo costo en todas las corridas.
+
+El caso E06 permite observar un límite de la interpretación. Allí el cognitivo redujo la mediana respecto al original, de 0,368383 a 0,353077. El AG con mutación por tamaño, la búsqueda local y el voraz alcanzaron también 0,353077. Por eso se comparó cada componente con un control específico antes de atribuirle la mejora.
+
+\salto
+\subsection{¿Qué explica la mejora frente al original?}
+En cada par se restó el $J$ de la referencia al de la primera estrategia. Una diferencia negativa favorece a la primera. Se conservaron los empates y se excluyó E05 por carecer de asignaciones válidas.
+
+\cabtabla{Comparaciones sobre 240 pares válidos por fila}
+\begin{datos}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+\tit{Estrategia}&\tit{Referencia}&\tit{Menor $J$}&\tit{Igual}&\tit{Mayor $J$}&\tit{Media de $\Delta J$}\\\midrule
+AG por tamaño & Original &151&81&8&$-0{,}004541$\\
+Cognitivo & Original &153&67&20&$-0{,}004529$\\
+Cognitivo & AG por tamaño &28&174&38&$+0{,}000012$\\
+Cognitivo & Voraz &86&138&16&$-0{,}001588$\\
+Cognitivo & Búsqueda local &85&138&17&$-0{,}008804$\\
+Cognitivo & Sin memoria &6&225&9&$-0{,}000033$\\
+Cognitivo & Sin supervisión &34&174&32&$-0{,}000079$\\
+\bottomrule
+\end{tabular*}
+\end{datos}
+\nota{Se usaron los valores de $J$ registrados a seis decimales. Cada par compara dos estrategias sobre la misma entrada y semilla. La media resume esta muestra de problemas.}
+
+\subsubsection*{Efecto de la tasa de mutación}
+Modificar solo la tasa según el tamaño redujo $J$ en 0,004541 de media. La arquitectura completa lo redujo en 0,004529. Entre ambas estrategias hubo 174 empates, 28 casos favorables al cognitivo y 38 desfavorables. \textbf{La mejora frente al original se explica principalmente por el ajuste de la mutación.} Los contrastes no identifican un porcentaje causal atribuible a cada componente.
+
+En una comprobación posterior se excluyeron E04, que comparte las cargas de E01, y EX, por su tamaño. En los 180 pares restantes, la reducción media fue 0,005109 para el AG por tamaño y 0,005098 para el cognitivo. La interpretación se mantuvo.
+
+\subsubsection*{Límites estadísticos}
+Los 240 pares no representan 240 problemas independientes. El reinicio utiliza la semilla siguiente y puede compartir aleatoriedad con otra réplica. Las ejecuciones del voraz repiten una respuesta determinista. La prueba bilateral de signos excluye empates y sus valores de probabilidad se consideran exploratorios. No se infiere una superioridad general a partir de estos conteos.
+
+\salto
+\subsection{Memoria y metacognición}
+El modo completo recuperó una experiencia en las 150 corridas de E01, E02, E03, E04 y E06. En E08 rechazó el historial corrupto y siguió funcionando. La prueba de recarga en el navegador confirmó que una experiencia guardada podía sustituir la tasa configurada en una ejecución posterior.
+
+\figura{ablaciones.png}{Efecto de activar la memoria y la supervisión por separado. La mejora significa que el modo completo obtuvo un costo menor que la variante correspondiente. Cada barra representa 30 pares válidos. Elaboración propia.}
+
+En E06, el caso de recurrencia, el modo completo ganó tres veces, empató 24 y perdió tres frente a la variante sin memoria. La recuperación tuvo un efecto observable sobre la configuración, pero los tres perfiles de calibración aportaban la misma tasa.
+
+En E07, el primer intento se estancó en las 30 semillas. En el conjunto principal, el modo completo ganó 34 veces y perdió 32 respecto de la variante sin supervisión. La mediana de las diferencias fue cero. La parada temprana en EX sí ahorró evaluaciones.
+
+En conjunto, \textbf{no se observó una ventaja clara de la memoria ni de la metacognición en la calidad final}. El resultado distingue la capacidad para detectar un evento y actuar de la capacidad para superar a un método más sencillo.
+
+\salto
+\subsection{Adaptación y continuidad de los casos}
+Se contó un cambio de responsable solo cuando el identificador de la solicitud aparecía en los repartos anterior y posterior. Las altas nuevas se excluyeron. Esta distinción permite preguntar cuánto trabajo existente se redistribuye al cambiar el entorno.
+
+\cabtabla{Solicitudes reasignadas en el modo cognitivo sobre las 100 originales}
+\begin{datos}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}P{44mm}rrP{65mm}@{}}
+\toprule
+\tit{Cambio desde E01}&\tit{Mediana}&\tit{Rango}&\tit{Interpretación}\\\midrule
+E02. Aumento de demanda &85,5&76--91&Se excluyeron las 50 incorporaciones.\\
+E03. Cambio combinado &89&85--95&Conservar el identificador no garantiza que se conserve el trabajo.\\
+E04. Solo prioridades &0&0--0&Cambió el orden de las colas sin trasladar casos.\\
+Dos ausencias aisladas &86&78--90&Se mantuvieron las solicitudes y las condiciones de los otros ocho funcionarios.\\
+\bottomrule
+\end{tabular*}
+\end{datos}
+\nota{Medianas de 30 semillas. La última fila corresponde a un control posterior y se mantiene fuera del conjunto principal.}
+
+\subsubsection*{Por qué se añadió un control de ausencias}
+En E03 el generador omitió el sorteo de capacidad de los ausentes y alteró la secuencia pseudoaleatoria. La auditoría detectó dos ausencias, siete cambios adicionales de capacidad, nueve de carga pendiente y modificaciones de esfuerzo, prioridad o tema en 95 solicitudes. La mediana de 89 describe ese cambio combinado.
+
+Para aislar las ausencias se copió E01 y se fijó en cero únicamente la capacidad de F1 y F2. Se comprobaron los 210 repartos de partida y se calcularon otros 210. El modo cognitivo reasignó una mediana de \textbf{86 solicitudes de 100}. La mediana de traslados desde los dos ausentes fue 21 y la de cambios entre funcionarios que seguían activos fue 65. No se calculó cuántos de esos movimientos eran evitables.
+
+El cognitivo obtuvo una mediana de $J$ de 0,412545 y el original de aproximadamente 0,424081. Ambos cambiaron una mediana de 86 responsables de caso. El voraz obtuvo 0,412545 con 84 traslados. La adaptación reasignó la mayoría de las solicitudes ante cambios de demanda o disponibilidad. Modificar solo las prioridades produjo un resultado distinto.
+
+\salto
+\subsection{Experimento complementario de escala}
+El escenario de 150 solicitudes y 12 activos se añadió después del cierre y aprobación del experimento principal. Sus resultados se presentan por separado. La instancia histórica exige 435,5 horas sobre 535 disponibles. E02, en cambio, cuenta con diez activos y otra demanda. Se conservaron los siete modos, las semillas 1 a 30, la memoria inicial y el tope de 4.850 evaluaciones. Los 210 repartos fueron válidos.
+
+\cabtabla{Calidad, estabilidad y tiempo en el escenario de 150 solicitudes y 12 activos}
+\begin{datos}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\tit{Modo}&\tit{Mediana de $J$}&\tit{Desviación estándar de $J$}&\tit{Mediana en ms}\\\midrule
+Original acotado&0,530983&0,008788&882,7\\
+Cognitivo&0,518539&0,002799&884,7\\
+Voraz&0,518680&0&2,4\\
+Búsqueda local&0,517838&0,002293&324,8\\
+AG por tamaño&0,518376&0,002621&787,2\\
+Sin memoria&0,518539&0,002799&883,7\\
+Sin supervisión&0,530983&0,008788&894,3\\
+\bottomrule
+\end{tabular*}
+\end{datos}
+
+\figura{escala_150x12.png}{Distribución de $J$ en el complemento posterior. Cada método produjo 30 asignaciones válidas. La búsqueda local obtuvo la menor mediana. Elaboración propia.}
+
+El cognitivo ganó 29 de los 30 pares frente al original y empató uno. Frente al AG por tamaño ganó 15, empató uno y perdió 14. La búsqueda local lo superó en 18 pares.
+
+\salto
+\subsection{Funcionamiento y verificación del prototipo}
+En el complemento de escala no hubo aciertos de memoria. Sin supervisión, la tasa permaneció en 0,05. Con supervisión, el reinicio introdujo $1/150$ y mejoró el costo en 29 pares frente a la variante sin supervisión. El AG por tamaño también consiguió 29 mejoras y un empate frente al original sin reiniciar. El beneficio de intervenir frente a una tasa fija no implica una ventaja adicional consistente frente a elegir la tasa por tamaño desde el inicio.
+
+\subsubsection*{Pruebas y reproducción histórica}
+Se fijaron 20 respuestas de referencia antes de modificar el AG, con semillas 1 y 42. Las pruebas posteriores comprobaron sus huellas sin tiempo. En una copia aislada de la versión histórica pasaron las 43 pruebas originales y se ejecutaron 30 semillas. Coincidieron las 912 filas por ejecución y las 42 de resumen al excluir sus columnas de tiempo. También coincidieron las huellas del código y de las entradas.
+
+Las 79 pruebas finales, incluidas las originales, comprobaron las restricciones, el límite a mitad de generación, las reparaciones, la conservación del mejor candidato, la recuperación y la integridad de las mediciones. En Chrome se verificaron la coincidencia con CPython salvo tiempos en los casos probados, la persistencia tras recargar, el borrado, el almacenamiento bloqueado, la cuota agotada y la vista móvil. Las capturas corresponden a ejecuciones locales.
+
+\subsubsection*{Aportes del estudiante}
+Andrés Mauricio Domínguez Sánchez definió el alcance individual y aprobó las fases del proyecto. Solicitó que la mutación pudiera subir o bajar, que se reservaran evaluaciones para reintentos y que se comparara el modo completo con un AG cuya única modificación fuera la tasa por tamaño. Esta última decisión permitió identificar la explicación principal de la mejora.
+
+El estudiante pidió además separar calibración y evaluación, contar las reasignaciones, reproducir el protocolo histórico y añadir el escenario de escala sin incorporarlo retrospectivamente a la muestra principal. Estas decisiones hicieron visibles el costo de trasladar casos y los límites de la memoria.
+
+\subsubsection*{Declaración de uso de inteligencia artificial}
+Se utilizó Codex de OpenAI como apoyo para programar, ejecutar pruebas, procesar datos, detectar los cambios simultáneos en E03, preparar el control aislado, revisar referencias y redactar y maquetar el documento en \LaTeX. Las cifras proceden de ejecuciones del software sobre datos sintéticos. La responsabilidad de revisar, interpretar y presentar el trabajo corresponde al estudiante.
+
+
+\salto
+\section{Conclusiones}
+La arquitectura implementada permitió reconocer cambios, seleccionar restricciones, recuperar una configuración y revisar la estrategia de búsqueda. Sus trazas permiten distinguir una recomendación válida, un diagnóstico concluyente y una búsqueda fallida. Esta correspondencia funcional con procesos humanos ayuda a explicar el comportamiento del programa, sin demostrar equivalencia psicológica o neuronal.
+
+\subsubsection*{Beneficios}
+La validación evita entregar repartos parciales y permite detectar una sobrecarga demostrada antes de evaluar candidatos. Conservar el mejor reparto protege la solución encontrada si un reintento empeora el costo. En el ejemplo con óptimo conocido, la parada temprana permitió alcanzar la misma calidad con menos evaluaciones que el AG acotado.
+
+\subsubsection*{Aprendizajes}
+La comparación con una versión que solo cambia la mutación resultó decisiva. Su reducción media del costo fue prácticamente la misma que la del sistema completo. La evidencia apunta principalmente a la tasa de mutación como explicación de la mejora frente al original. No se observó una ventaja clara y general de la memoria ni de la metacognición sobre la calidad final. Una traza demuestra que un mecanismo intervino, pero su utilidad requiere un contraste independiente.
+
+\subsubsection*{Retos}
+El principal reto operativo es la continuidad. En el control aislado, dos ausencias condujeron a una mediana de 86 reasignaciones sobre 100 solicitudes. También se identificaron limitaciones experimentales, entre ellas la escasa variedad de tasas recuperadas, el solapamiento de semillas y los cambios simultáneos del escenario E03.
+
+\subsubsection*{Recomendaciones}
+Conviene comparar alternativas que protejan trabajos ya iniciados y que midan de forma explícita el costo de trasladar un caso. Una nueva evaluación debería separar el efecto del reinicio del efecto de la tasa, entrenar la memoria con perfiles diversos, utilizar subsemillas sin solapamiento y estudiar secuencias longitudinales definidas de antemano. Estas propuestas no alteraron las mediciones presentadas.
+
+\subsubsection*{Aplicaciones}
+El prototipo podría apoyar la distribución de solicitudes ciudadanas, mesas de ayuda o equipos de soporte con competencias específicas. Antes de un uso real habría que validar la estimación del esfuerzo, conocer las restricciones de cada servicio y permitir que un responsable revise el reparto y el impacto de los cambios.
+
+\salto
+\section{Referencias}
+\begingroup
+\setlength{\parskip}{0pt}
+\linespread{1}\fontsize{12}{28}\selectfont\raggedright
+\entrada{Baddeley, A. (2012). Working memory: Theories, models, and controversies. \textit{Annual Review of Psychology, 63}(1), 1--29. \doi{10.1146/annurev-psych-120710-100422}}
+\entrada{Diamond, A. (2013). Executive functions. \textit{Annual Review of Psychology, 64}(1), 135--168. \doi{10.1146/annurev-psych-113011-143750}}
+\entrada{Fitousi, D. (2025). Bits of confidence: Metacognition as uncertainty reduction. \textit{Psychonomic Bulletin \& Review, 32}(6), 2734--2762. \doi{10.3758/s13423-025-02752-z}}
+\entrada{Fleming, S. M. (2024). Metacognition and confidence: A review and synthesis. \textit{Annual Review of Psychology, 75}(1), 241--268. \doi{10.1146/annurev-psych-022423-032425}}
+\entrada{Laird, J. E. (2012). \href{https://mitpress.mit.edu/9780262122962/the-soar-cognitive-architecture/}{\textit{The Soar cognitive architecture}}. MIT Press.}
+\entrada{Laird, J. E., Lebiere, C., \& Rosenbloom, P. S. (2017). A standard model of the mind: Toward a common computational framework across artificial intelligence, cognitive science, neuroscience, and robotics. \textit{AI Magazine, 38}(4), 13--26. \doi{10.1609/aimag.v38i4.2744}}
+\salto
+\entrada{Lee, Y., \& Engle, R. (2026). Beyond working memory capacity: Attention control as the underlying mechanism of cognitive abilities. \textit{Journal of Intelligence, 14}(2), Artículo 22. \doi{10.3390/jintelligence14020022}}
+\entrada{Litwin, P., Paulewicz, B., \& Siedlecka, M. (2025). Reporting confidence decreases response and change-of-mind accuracy in a perceptual decision task. \textit{Journal of Experimental Psychology: Human Perception and Performance, 51}(5), 612--628. \doi{10.1037/xhp0001297}}
+\entrada{Oberauer, K. (2019). Working memory and attention -- A conceptual analysis and review. \textit{Journal of Cognition, 2}(1), Artículo 36. \doi{10.5334/joc.58}}
+\entrada{Shekhar, M., \& Rahnev, D. (2024). How do humans give confidence? A comprehensive comparison of process models of perceptual metacognition. \textit{Journal of Experimental Psychology: General, 153}(3), 656--688. \doi{10.1037/xge0001524}}
+\entrada{Stocco, A., Sibert, C., Steine-Hanson, Z., Koh, N., Laird, J. E., Lebiere, C. J., \& Rosenbloom, P. (2021). Analysis of the human connectome data supports the notion of a “Common Model of Cognition” for human and human-like intelligence across domains. \textit{NeuroImage, 235}, Artículo 118035. \doi{10.1016/j.neuroimage.2021.118035}}
+\endgroup
+
+\salto
+\appendix
+\section{Trazabilidad y reproducción}
+Las versiones corresponden a la rama local \ruta{actividad-4-cognitive}. La referencia histórica es \ruta{1844c74}. La tabla identifica los cambios hasta el informe técnico que sustenta esta versión académica. Los identificadores se abrevian a siete caracteres.
+
+\cabtabla{Commits y propósito de cada bloque}
+\begin{datos}
+\begin{tabular}{@{}P{24mm}P{133mm}@{}}
+\toprule
+\tit{Commit}&\tit{Contenido}\\\midrule
+\ruta{b01479e}&Línea base del AG original con las semillas 1 y 42.\\
+\ruta{c0af664}&Tope de evaluaciones y regresión de las 20 respuestas originales.\\
+\ruta{a49bc98}&Percepción, recuperación por similitud y reinicio con reserva.\\
+\ruta{640ceb7}&Protocolo principal, calibración independiente y modos pareados.\\
+\ruta{54981a4}&Resultados de 1.687 ejecuciones, tablas y gráficas.\\
+\ruta{5c27470}&Integración en Pyodide, historial y capturas de la aplicación local.\\
+\ruta{7d4a70c}&Diagrama, comprobación de asignaciones y cierre de la etapa experimental.\\
+\ruta{71c7dd7}&Protocolo adicional para la escala de 150 solicitudes y 12 funcionarios.\\
+\ruta{4985c7a}&Resultados de las 210 ejecuciones del complemento posterior.\\
+\ruta{b3a97c4}&Visualización legible de competencias y sincronización de la web.\\
+\ruta{ad41ec6}&Reproducción histórica en copia temporal y comparación de ambos CSV.\\
+\ruta{6971e31}&Control posterior que modifica exclusivamente dos disponibilidades.\\
+\ruta{5ed9b66}&Reasignaciones por ausencia y otros movimientos del control aislado.\\
+\ruta{1c6f97d}&Síntesis de contrastes y pruebas de cierre.\\
+\ruta{bb93d4a}&Informe técnico y documentación de reproducción.\\
+\bottomrule
+\end{tabular}
+\end{datos}
+
+\subsubsection*{Entorno y control de versiones}
+El programa se ejecutó en Windows 10 con Python 3.13.7. La reproducción usó una copia del código original con sus saltos de línea conservados. El resultado histórico de referencia se había generado en Linux con Python 3.13.18. Se excluyeron los tiempos de las comparaciones de identidad y se conservaron las salidas originales.
+
+\salto
+\subsection{Rutas de los materiales}
+Las rutas siguientes se interpretan desde la raíz de BioAsigna. Los datos de evaluación y las capturas están en \ruta{evidencias/actividad4/}. El índice \ruta{evidencias.md} de esa carpeta relaciona cada evidencia con su origen y reproducción.
+
+\cabtabla{Ubicación de los archivos técnicos}
+\begin{datos}
+\begin{tabular}{@{}P{48mm}P{110mm}@{}}
+\toprule
+\tit{Elemento} & \tit{Ruta o archivo}\\\midrule
+Modelo, AG y referencias & \ruta{core/model.py}, \ruta{core/genetic_algorithm.py} y \ruta{core/baselines.py}\\
+Arquitectura cognitiva & \ruta{core/cognitive/__init__.py}, \ruta{core/cognitive/percepcion.py} y \ruta{core/cognitive/memoria.py}\\
+Interfaz y sincronización & \ruta{core/api.py}, \ruta{docs/app.js}, \ruta{docs/motor.js} y \ruta{build_web.py}\\
+Entradas de la aplicación & \ruta{data/scenarios.json}\\
+Pruebas y reproducción & \ruta{tests/}, \ruta{tests/web.cjs} y \ruta{experiments/}\\\midrule
+\multicolumn{2}{@{}l}{\tit{Dentro de \ruta{evidencias/actividad4/}}}\\\midrule
+Informe de partida & \ruta{INFORME_TECNICO.md} y \ruta{linea_base.json}\\
+Experimento principal & \ruta{experimento/entradas.json}, \ruta{experimento/ejecuciones.csv}, \ruta{experimento/trazas.jsonl} y \ruta{experimento/analisis/}\\
+Calibración & \ruta{experimento/calibracion.csv} y \ruta{experimento/memoria.json}\\
+Contrastes y eventos & \ruta{sintesis/contrastes.csv} y \ruta{sintesis/eventos.json}\\
+Estudios posteriores & \ruta{complementario_150x12/} y \ruta{control_ausencias/}\\
+Verificación histórica & \ruta{reproduccion_historica/verificacion.json}\\
+Interfaz y pruebas & \ruta{web_4_0_1/}, \ruta{web_4_0_1.log} y \ruta{pruebas_finales.log}\\
+\bottomrule
+\end{tabular}
+\end{datos}
+
+\subsubsection*{Reproducción sin sobrescribir las evidencias}
+El archivo \ruta{README.md} contiene la secuencia completa de ejecución. Para regenerar el experimento principal en un directorio nuevo y comprobar la suite se utilizan estos comandos desde la raíz del proyecto.
+
+{\small\begin{verbatim}
+python -m experiments.actividad4 corrida_principal
+python -m experiments.analisis4 corrida_principal
+python -m pytest -q
+\end{verbatim}}
+La bitácora externa \ruta{../bitacora_codex.md} conserva los comandos y las salidas de cada bloque. La reproducción del experimento histórico se ejecuta mediante \ruta{experiments/reproducir_historico.py} en una copia aislada.
+
+
+\salto
+\linespread{1.09}\selectfont
+\section{Capturas de la aplicación}
+Las figuras de este anexo son capturas de la versión 4.0.1 en Chrome, servida por HTTP local. Se muestran recortes de las pantallas para facilitar la lectura. Las mediciones del navegador pertenecen a ejecuciones individuales.
+
+\recorte{02_interfaz.png}{130 211 130 0}{Pantalla de inicio. El selector de estrategia comparte la vista con el escenario, el presupuesto, la semilla y los parámetros del algoritmo genético.}
+
+\recorte{03_escenario.png}{0 483 0 0}{Funcionarios del escenario de heterogeneidad. La tabla de entrada permite revisar competencias, horas pendientes y capacidad residual antes de ejecutar la búsqueda.}
+
+\salto
+\subsection{Comparación con una entrada común}
+\recorte{04_original.png}{0 1970 0 0}{AG original acotado, 30 solicitudes, seis funcionarios y semilla 1. La interfaz presenta el costo redondeado y la comparación con el voraz.}
+
+\recorte{05_cognitivo.png}{0 2805 0 0}{Modo cognitivo con la misma entrada, semilla y límite de evaluaciones. El resultado incluye un reintento. La traza completa del ajuste se reproduce en el desarrollo.}
+
+\recorte{10_comparacion.png}{0 1937 0 941}{Vista comparativa del escenario de 20 solicitudes y cinco funcionarios, semilla 42. Las cinco estrategias reciben los mismos datos. El método voraz evalúa un único reparto.}
+
+\salto
+\subsection{Recuperación y diagnóstico}
+\recorte{07_memoria.png}{0 2210 0 0}{Recuperación tras recargar la página. Con semilla 42 se solicitó una mutación de 0,17 y se aplicó la tasa guardada por la ejecución anterior del mismo escenario.}
+
+\recorte{09_infactibilidad.png}{0 1537 0 0}{Diagnóstico local de saturación. La demanda de 40 horas supera las 30 disponibles. Es un ejemplo de la interfaz distinto de E05, que utiliza 250 solicitudes.}
+
+\salto
+\subsection{Cambios de entorno}
+El escenario web de adaptación parte de 20 solicitudes, incorpora tres nuevas y combina una ausencia con una reducción de capacidad. La persona responsable puede revisar las cargas anteriores y posteriores y determinar qué casos conviene conservar.
+
+\recorte{08_adaptacion.png}{0 1385 0 1390}{Comparación anterior y posterior al cambio de entorno en la web, semilla 42. Se reasignaron 16 de las 20 solicitudes previas. Las tres nuevas quedan fuera del conteo.}
+
+\recorte{08_adaptacion.png}{0 120 0 3064}{Fragmento del reparto propuesto. La columna con el responsable anterior y las filas resaltadas permiten revisar los cambios uno a uno.}
+
+Esta demostración permite observar la interacción con el prototipo. La evaluación de continuidad de la sección de resultados procede de ejecuciones diferentes, con 100 solicitudes iniciales y 30 semillas.
+
+\salto
+\section{Gráficas complementarias}
+\figura{tasa.png}{Proporción de asignaciones factibles por método. E05 se ejecutó una vez por modo y terminó por diagnóstico de sobrecarga. Elaboración propia con datos de consola.}
+\vspace{3mm}
+\figura{sigma_mediana.png}{Dispersión de la ocupación entre los funcionarios activos. La altura representa la mediana de la desviación poblacional dentro de cada reparto. E05 carece de reparto válido. Elaboración propia.}
+
+\salto
+\subsection{Costo computacional}
+\figura{ms_mediana.png}{Tiempo mediano por escenario y método en CPython. Las mediciones corresponden al entorno local con tres procesos concurrentes. Elaboración propia.}
+\vspace{3mm}
+\figura{evaluaciones_mediana.png}{Mediana de evaluaciones de candidatos. El AG acotado tiene un máximo de 4.850. La terminación por cota en EX reduce el consumo del modo cognitivo. Elaboración propia.}
+
+\salto
+\subsection{Intervenciones y traslados}
+\figura{activaciones.png}{Ejecuciones con recuperación de memoria o cambio de tasa. Las activaciones muestran que el mecanismo intervino, sin establecer por sí solas una mejora. Elaboración propia.}
+\vspace{3mm}
+\figura{reasignadas_mediana.png}{Solicitudes previas que cambiaron de responsable en el experimento principal. E03 incluye cambios simultáneos. Para el efecto aislado de dos ausencias se utiliza el control posterior de la tabla de adaptación. Elaboración propia.}
+\end{document}

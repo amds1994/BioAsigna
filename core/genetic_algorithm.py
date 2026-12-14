@@ -14,10 +14,13 @@ from .constructivo import construir, reparar
 from .model import construir_resultado, diagnosticar_infactibilidad, evaluar, validar_parametros
 
 
-def ejecutar_ag(inst, parametros=None):
+def ejecutar_ag(inst, parametros=None, *, tope=None, supervisor=None, inicial=None):
+    """El supervisor recibe cada resumen y puede pedir parada. El tope incluye reparaciones."""
+    if tope is not None and (type(tope) is not int or tope < 0):
+        raise ValueError("Tope inválido")
     t0 = time.perf_counter()
     params = validar_parametros(parametros)
-    if diagnosticar_infactibilidad(inst):
+    if tope == 0 or diagnosticar_infactibilidad(inst):
         return construir_resultado(inst, "ag", None, params, [], 0, t0)
 
     rng = random.Random(params["semilla"])
@@ -26,12 +29,16 @@ def ejecutar_ag(inst, parametros=None):
     estado = {"evals": 0, "reparaciones": 0}
     historial = []
 
+    def agotado():
+        return tope is not None and estado["evals"] >= tope
+
     def evaluar_(X):
+        assert not agotado()
         estado["evals"] += 1
         return evaluar(inst, X)
 
     def con_reparacion(X, ev):
-        if ev[0][0] == 0:
+        if ev[0][0] == 0 or agotado():
             return ev
         movs = reparar(inst, X, rng)
         if movs:
@@ -57,8 +64,20 @@ def ejecutar_ag(inst, parametros=None):
             "factibles": len(factibles),
         })
 
+        return supervisor and supervisor(dict(historial[-1], evaluaciones=estado["evals"]))
+
     pob = []
-    for _ in range(N):
+    for cromosoma in inicial or ():
+        if agotado() or len(pob) == N:
+            break
+        X = list(cromosoma)
+        if len(X) != inst.n or any(type(j) is not int or j not in inst.dominio[i]
+                                   for i, j in enumerate(X)):
+            raise ValueError("Cromosoma inicial incompatible")
+        pob.append((X, con_reparacion(X, evaluar_(X))))
+    for _ in range(N - len(pob)):
+        if agotado():
+            break
         r = rng.random()
         if r < 0.30:
             X = [rng.choice(inst.dominio[i]) for i in range(inst.n)]
@@ -67,12 +86,15 @@ def ejecutar_ag(inst, parametros=None):
         else:
             X = construir(inst, rng, "esfuerzo", 0.5)
         pob.append((X, con_reparacion(X, evaluar_(X))))
-    registrar(0, pob)
+    mejor = min(pob, key=lambda ind: ind[1][0])
+    detener = registrar(0, pob)
 
     for g in range(1, G + 1):
+        if detener or agotado():
+            break
         pob.sort(key=lambda ind: ind[1][0])
         nueva = pob[:elit]
-        while len(nueva) < N:
+        while len(nueva) < N and not agotado():
             i1 = min(rng.sample(range(N), k), key=lambda t: pob[t][1][0])
             i2 = min(rng.sample(range(N), k), key=lambda t: pob[t][1][0])
             p1, p2 = pob[i1][0], pob[i2][0]
@@ -82,13 +104,16 @@ def ejecutar_ag(inst, parametros=None):
             else:
                 h1, h2 = list(p1), list(p2)
             for hijo in (h1, h2):
-                if len(nueva) >= N:
+                if len(nueva) >= N or agotado():
                     break
                 mutar(hijo)
                 nueva.append((hijo, con_reparacion(hijo, evaluar_(hijo))))
         pob = nueva
-        registrar(g, pob)
+        actual = min(pob, key=lambda ind: ind[1][0])
+        # La llamada histórica sin extensiones devuelve la última generación.
+        if (tope is None and supervisor is None and inicial is None) or actual[1][0] < mejor[1][0]:
+            mejor = actual
+        detener = registrar(g, pob)
 
-    mejor = min(pob, key=lambda ind: ind[1][0])
     return construir_resultado(inst, "ag", mejor[0], params, historial,
                                estado["evals"], t0, estado["reparaciones"])

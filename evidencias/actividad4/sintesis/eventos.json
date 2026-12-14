@@ -1,0 +1,35 @@
+{
+  "E02": {
+    "total": 50,
+    "por_tipo": {
+      "alta": 50
+    },
+    "solicitudes_distintas": 50
+  },
+  "E03": {
+    "total": 209,
+    "por_tipo": {
+      "ausencia": 2,
+      "capacidad": 7,
+      "pendiente": 9,
+      "esfuerzo": 58,
+      "prioridad": 67,
+      "tematica": 66
+    },
+    "solicitudes_distintas": 95
+  },
+  "E04": {
+    "total": 52,
+    "por_tipo": {
+      "prioridad": 52
+    },
+    "solicitudes_distintas": 52
+  },
+  "E03_aislado": {
+    "total": 2,
+    "por_tipo": {
+      "ausencia": 2
+    },
+    "solicitudes_distintas": 0
+  }
+}
